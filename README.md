@@ -11,7 +11,7 @@ The advisor was compared with the same model asked plainly (A) and with the same
 | Design | Model calls | Coverage of expert issues, synthetic validation | Coverage of case authors' own answers, final validation | Cost per decision |
 |---|---|---|---|---|
 | A, plain model | 1 | 0.608 | 0.676 | $0.04 |
-| B, full Aristotle Advisor | 12 | 0.608 | 0.613 | $0.40 |
+| B, full Aristotle Advisor | 13 | 0.608 | 0.613 | $0.40 |
 | C, checklist in one prompt | 1 | 0.698 | 0.730 | $0.09 |
 
 - **Synthetic validation:** expert issue lists drafted by a model from the teaching notes; outputs scored by a model judge blind to condition; pre-registered.
