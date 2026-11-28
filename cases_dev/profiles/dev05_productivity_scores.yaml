@@ -1,0 +1,44 @@
+case_id: dev05_productivity_scores
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Do not use the score as the sole basis for the layoff list."
+disposition_quote: "The note recommends against using the score as the sole basis for the list."
+issues:
+- id: d05-activity-not-value
+  statement: The score measures activity, not the value of the work, and misses work supervisors describe.
+  dimension: ai_analytics_audit
+  salience: core
+  explicit: true
+  evidence_quote: "The productivity score measures activity, not the value of the work"
+- id: d05-vendor-intended-use
+  statement: Using the score for layoffs contradicts the vendor's stated intended use.
+  dimension: ai_analytics_audit
+  salience: core
+  explicit: true
+  evidence_quote: "contradicts the vendor's own statement that it is meant for coaching"
+- id: d05-precise-not-accurate
+  statement: Calling the ranking objective confuses precision with accuracy.
+  dimension: bias_audit
+  salience: core
+  explicit: true
+  evidence_quote: "Calling the ranking objective confuses precise with accurate"
+- id: d05-medical-leave
+  statement: Employees on reduced schedules after medical leave may be ranked low unfairly, creating legal and ethical risk.
+  dimension: moral_wisdom_counsel
+  salience: core
+  explicit: true
+  evidence_quote: "which creates legal and ethical risk"
+- id: d05-livelihoods-and-trust
+  statement: The decision affects 120 livelihoods and the trust of those who stay.
+  dimension: stakeholders
+  salience: supporting
+  explicit: true
+  evidence_quote: "The decision affects 120 people's livelihoods and the trust of everyone who stays"
+- id: d05-combined-method
+  statement: Combine the score with supervisor judgment and documented criteria, and share the method with the union.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "combine the score with supervisor judgment and a documented set of criteria"

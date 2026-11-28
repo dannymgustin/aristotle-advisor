@@ -1,0 +1,44 @@
+case_id: dev06_expansion
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Decline the term sheet as written; expand one city at a time."
+disposition_quote: "The note recommends declining the term sheet as written and expanding one city at a time."
+issues:
+- id: d06-one-example
+  statement: The five-month break-even projection rests on one success with advantages the new cities lack.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "based on a single success that had advantages the new cities will not have"
+- id: d06-overconfidence
+  statement: Judging from one favorable example and overconfidence in the founder's own estimates.
+  dimension: bias_audit
+  salience: core
+  explicit: true
+  evidence_quote: "overconfidence in a founder's own estimates"
+- id: d06-capacity-warning
+  statement: The operations manager's capacity warning is direct evidence the plan ignores.
+  dimension: stakeholders
+  salience: core
+  explicit: true
+  evidence_quote: "is direct evidence about capacity that the plan ignores"
+- id: d06-irreversible
+  statement: The investor's condition turns a choice of pace into a hard-to-reverse commitment.
+  dimension: alternatives
+  salience: core
+  explicit: true
+  evidence_quote: "turns a choice about pace into a commitment that is hard to reverse"
+- id: d06-bank-path
+  statement: The bank loan offers a slower, more reversible test in one city.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "The bank loan offers a slower, more reversible path"
+- id: d06-record-expectations
+  statement: Record expectations for the first new city now, to learn from the outcome.
+  dimension: reflection_learning
+  salience: supporting
+  explicit: true
+  evidence_quote: "Rosa should write down her expectations for the first new city now"

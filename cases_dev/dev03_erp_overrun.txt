@@ -1,0 +1,5 @@
+Meridian Components, a manufacturer with $310 million in annual revenue, began replacing its 20-year-old order and inventory system in 2024. The project was budgeted at $2.8 million and 12 months. It is now 18 months in, $4.2 million has been spent, and the integrator estimates another $1.5 million and seven months to finish. The CIO, Marcus Bell, sponsored the project and presented it to the board as his signature initiative.
+
+Marcus is asking the CEO, Elena Ortiz, to approve the additional $1.5 million at the December budget review. His memo says that stopping now would "waste the $4.2 million already invested." The integrator's last two estimates were each missed by about four months. Two plant managers have told Elena privately that their teams have stopped reporting problems with the test version because, as one put it, "Marcus takes it personally."
+
+There are other options. A different vendor has offered to finish only the inventory module for $600,000 in four months, leaving order entry on the old system for now. The old system still works but its support contract ends in 2027. Elena has not asked anyone outside the project team to review its status.

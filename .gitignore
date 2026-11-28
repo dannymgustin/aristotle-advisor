@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+*.key
+
+# Copyrighted case material (AABRI): rebuild with the scripts in cases/
+cases/pdfs/
+cases/teaching_notes/
+cases/*.txt
+cases_clean/
+cases_moral/
+cases_reworded/
+cases_counterfactual/
+cases_withheld/
+
+# Derived from the teaching notes
+study/profiles*/
+study/review_sheets/
+study/tn_units/
+study/sme_coding/
+
+# Raw run outputs (they quote the cases); summaries are in results/
+runs/
+
+# Local
+.DS_Store

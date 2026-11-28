@@ -1,0 +1,184 @@
+# AI and decision-support research source pack.
+#
+# Grounds the AI & Analytics Audit dimension (and parts of Reflection &
+# Learning). These are modern, copyrighted sources, so every entry is a
+# PARAPHRASE with a citation, never a verbatim quotation.
+#
+# What "verified" means for this file: the citation metadata (authors, year,
+# venue, DOI or arXiv id) was checked against the publisher or arXiv page
+# during the Literature Survey (Doc I) research pass. The paraphrased
+# findings below were written from general knowledge of each paper and were
+# NOT all re-read line by line. Each entry's notes say what it was checked
+# against (full article, abstract only, or nothing yet). Spot-check any
+# specific finding against the paper before relying on it in the final
+# report.
+
+- id: skitka-1999-automation-bias
+  tradition: ai_research
+  dimension_tags: [ai_analytics_audit, bias_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Skitka, Mosier, and Burdick compared people doing a simulated flight
+    task with and without an automated aid that was highly but not
+    perfectly reliable. On events where the aid failed to give a prompt,
+    people who had the aid missed far more of them than people working
+    without it (errors of omission). When the aid gave a wrong directive,
+    people usually followed it even though it contradicted their training
+    and other fully valid indicators in front of them (errors of
+    commission); this second kind of error could only be measured in the
+    group that had the aid. The authors suggest the aid is used as a
+    shortcut that replaces more vigilant monitoring and decision-making,
+    and call the pattern automation bias.
+  locator: "pp. 991-993, 998-999"
+  source_title: "Does Automation Bias Decision-Making?"
+  translator_or_edition: "Skitka, L. J., Mosier, K. L., & Burdick, M. (1999). International Journal of Human-Computer Studies, 51(5), 991-1006."
+  source_url: "https://doi.org/10.1006/ijhc.1999.0252"
+  notes: >
+    Checked against the full article on 2026-11-16 and corrected: the
+    earlier version said people without the aid made neither kind of
+    error, which overstated the result. Figures from p. 999: on the
+    unprompted events, people with the aid responded correctly 59% of the
+    time against 97% without it; on six wrong-directive events, people
+    followed the aid on average 3.92 times. Core citation for the AI &
+    Analytics Audit dimension's two basic questions: what would this model
+    or dashboard NOT flag, and is anyone checking its output against other
+    information.
+
+- id: dietvorst-2015-algorithm-aversion
+  tradition: ai_research
+  dimension_tags: [ai_analytics_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Across five studies, Dietvorst, Simmons, and Massey found that people
+    who had watched an algorithm make forecasts, and so had seen it err,
+    were less confident in it and less likely to choose it over a human
+    forecaster, even when they had seen the algorithm outperform that
+    human. Their explanation is that people lose confidence in an
+    algorithm more quickly than in a human after seeing each make the
+    same mistake. They call this algorithm aversion.
+  locator: "p. 114"
+  source_title: "Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err"
+  translator_or_edition: "Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Journal of Experimental Psychology: General, 144(1), 114-126."
+  source_url: "https://doi.org/10.1037/xge0000033"
+  notes: >
+    Checked against the article's abstract and introduction on 2026-11-16;
+    no substantive change needed. The individual studies were not reviewed
+    in detail. The opposite failure from automation bias: the dimension
+    should check for both over-trusting an analytic output and discarding
+    a sound one because of one visible miss.
+
+- id: logg-2019-algorithm-appreciation
+  tradition: ai_research
+  dimension_tags: [ai_analytics_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    In six experiments, Logg, Minson, and Moore found that lay people
+    followed advice more when they believed it came from an algorithm than
+    when they believed it came from a person. The effect weakened when
+    people had to choose between the algorithm's estimate and their own,
+    and when they had expertise in forecasting: experienced national
+    security professionals relied less on algorithmic advice than lay
+    people did, which hurt their accuracy.
+  locator: "pp. 90, 97"
+  source_title: "Algorithm Appreciation: People Prefer Algorithmic to Human Judgment"
+  translator_or_edition: "Logg, J. M., Minson, J. A., & Moore, D. A. (2019). Organizational Behavior and Human Decision Processes, 151, 90-103."
+  source_url: "https://doi.org/10.1016/j.obhdp.2018.12.005"
+  notes: >
+    Checked against the article's abstract and Experiment 4 on 2026-11-16;
+    no substantive change needed. Relevant to this project's own users:
+    experts may under-rely on algorithmic advice, the reverse of the usual
+    over-reliance assumption. The dimension should ask which way the
+    decision-maker is likely to err given their expertise.
+
+- id: bucinca-2021-cognitive-forcing
+  tradition: ai_research
+  dimension_tags: [ai_analytics_audit, reflection_learning]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    In an online experiment with 199 participants judging meal images,
+    Bucinca, Malaya, and Gajos compared simple explainable-AI designs with
+    "cognitive forcing functions" that make people think before accepting an
+    AI suggestion: deciding before seeing the AI's recommendation, seeing the
+    recommendation only on request, or waiting before it appears. Cognitive
+    forcing reduced over-reliance on the AI compared with the simple
+    explanation designs, and the authors report that people gave the least
+    favorable ratings to the designs that reduced over-reliance the most.
+    People higher in Need for Cognition benefited more, so these designs
+    help some users more than others.
+  locator: "Abstract; Sections 2.2, 3.1, 3.2.2, 4.1, 4.2, 5"
+  source_title: "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making"
+  translator_or_edition: "Bucinca, Z., Malaya, M. B., & Gajos, K. Z. (2021). Proceedings of the ACM on Human-Computer Interaction, 5(CSCW1), Article 188. Checked against the arXiv version, arXiv:2102.09692."
+  source_url: "https://ar5iv.labs.arxiv.org/html/2102.09692"
+  notes: >
+    Checked against the full arXiv text on 2026-11-25. Two cautions from the
+    body of the paper: on the cases where the AI was wrong, the reduction in
+    over-reliance was significant for one measure but described as "not
+    significantly so" for another (Section 4.1); and subjective ratings were
+    compared between categories of design, not design by design (Section
+    4.2). Do not cite it as showing that every forcing design beats every
+    explanation design. Practical precedent for recommending that the
+    decision-maker record their own judgment before reading the advice.
+
+- id: wallat-2024-citation-faithfulness
+  tradition: ai_research
+  dimension_tags: [ai_analytics_audit, evidence]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Wallat, Heuss, de Rijke, and Anand distinguish two properties of
+    citations in AI answers that are often treated as one. A citation is
+    correct if the cited document supports the statement. It is faithful
+    only if the model actually relied on that document to produce the
+    statement; correctness is necessary for faithfulness but not enough. An
+    unfaithful kind they call post-rationalization: the model reaches an
+    answer from what it already believes and then finds documents that
+    support it. In an experiment with one model (Command-R+) on
+    NaturalQuestions, when documents that merely contained a statement were
+    planted among the sources, the model cited them in up to 57 percent of
+    the tested cases.
+  locator: "Abstract; Sections 1, 3.2, 4.1, 5"
+  source_title: "Correctness is not Faithfulness in RAG Attributions"
+  translator_or_edition: "Wallat, J., Heuss, M., de Rijke, M., & Anand, A. (2024). arXiv:2412.18004."
+  source_url: "https://arxiv.org/html/2412.18004"
+  notes: >
+    Checked against the full arXiv text on 2026-11-25 and corrected. The
+    earlier entry said up to 57 percent of citations in such answers lack
+    faithfulness, which overstates the finding: the 57 percent comes from an
+    adversarial test on a single model and dataset (Section 5), and the
+    authors treat citing a planted document as post-rationalization by
+    assumption. Cite it as evidence that citation correctness does not
+    guarantee faithfulness, not as a rate for AI systems in general. This is
+    the reason the memorandum separates sources cited from sources merely
+    offered, and why that separation is still not proof of faithful use.
+
+- id: cornelissen-2022-reflection-machines
+  tradition: ai_research
+  dimension_tags: [reflection_learning, ai_analytics_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Cornelissen, van Eerdt, Schraffenberger, and Haselager propose a
+    "reflection machine": instead of suggesting a decision, it responds to
+    the decision a person has made by asking questions about their decision
+    strategy, with the aim of increasing the person's involvement, agency
+    and control and countering over-reliance on decision-support systems.
+    The article presents a proof-of-concept prototype evaluated on its
+    technical properties using four hand-built cases in medicine and law; it
+    does not test whether the questions improve decisions, and a footnoted
+    pilot with 20 participants found no clear trends in users' sense of
+    agency.
+  locator: "Sections: The design space of RMs; Case description; Evaluation; Discussion and conclusion (note 4)"
+  source_title: "Reflection Machines: Increasing Meaningful Human Control over Decision Support Systems"
+  translator_or_edition: "Cornelissen, N., van Eerdt, M., Schraffenberger, H., & Haselager, P. (2022). Ethics and Information Technology, 24(2), Article 19."
+  source_url: "https://doi.org/10.1007/s10676-022-09645-y"
+  notes: >
+    Checked against the open-access full text on 2026-11-25. Argyris is not
+    in its reference list; Schon was not found in the part of the reference
+    list that was read, but the end of the list was not read, so "does not
+    cite Schon" is unconfirmed. Closest published precedent for the
+    Reflection and Learning dimension's question-asking design; pairing it
+    with double-loop learning is this project's own synthesis.

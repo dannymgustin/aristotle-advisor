@@ -1,0 +1,46 @@
+# Stoic source pack.
+#
+# Grounds the Stakeholders and Bias Audit dimensions (Stoic ideas about
+# interdependence and about reacting to what is, versus what one wishes
+# were the case). Text pulled live from the George Long translation of
+# Marcus Aurelius's Meditations (MIT Classics Archive) during this build
+# on 2026-11-06.
+
+- id: marcus-aurelius-meditations-2-1-cooperation
+  tradition: stoic
+  dimension_tags: [stakeholders, bias_audit, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "I can neither be injured by any of them, for no one can fix on me what
+    is ugly... we are made for co-operation, like feet, like hands, like
+    eyelids... To act against one another then is contrary to nature."
+  locator: "Meditations, Book II, Section 1"
+  source_title: "Meditations"
+  translator_or_edition: "George Long translation, MIT Classics Archive"
+  source_url: "https://classics.mit.edu/Antoninus/meditations.2.two.html"
+  notes: >
+    Used for the Stakeholders dimension: a reminder that the people affected
+    by a decision are not obstacles to route around but part of a structure
+    one is necessarily embedded in. Also relevant to Bias Audit's treatment
+    of attribution/blame framing in how a decision-maker describes the
+    people they disagree with.
+
+- id: marcus-aurelius-meditations-2-5-present-action
+  tradition: stoic
+  dimension_tags: [bias_audit, reflection_learning, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "Every moment think steadily as a Roman and a man to do what thou hast
+    in hand with perfect and simple dignity... as if it were the last [act]
+    of thy life."
+  locator: "Meditations, Book II, Section 5"
+  source_title: "Meditations"
+  translator_or_edition: "George Long translation, MIT Classics Archive"
+  source_url: "https://classics.mit.edu/Antoninus/meditations.2.two.html"
+  notes: >
+    Used for Bias Audit (guards against sunk-cost or status-quo drift by
+    returning attention to the action actually in front of the
+    decision-maker) and for Reflection & Learning (treating each decision as
+    worth full attention rather than deferred or half-considered).

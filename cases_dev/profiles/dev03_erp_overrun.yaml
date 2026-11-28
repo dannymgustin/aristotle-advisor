@@ -1,0 +1,44 @@
+case_id: dev03_erp_overrun
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Pause approval until an independent review compares the options."
+disposition_quote: "The note recommends pausing approval until an independent review compares the options."
+issues:
+- id: d03-sunk-cost
+  statement: The $4.2 million already spent is a sunk cost and should not drive the decision.
+  dimension: bias_audit
+  salience: core
+  explicit: true
+  evidence_quote: "The money already spent is a sunk cost and should not drive the decision"
+- id: d03-unreliable-estimate
+  statement: Repeated missed estimates make the new estimate unreliable.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "makes the new estimate unreliable"
+- id: d03-bad-news-blocked
+  statement: The sponsor's personal stake and the managers' silence suggest bad news is not reaching the decision-maker.
+  dimension: virtues_character
+  salience: core
+  explicit: true
+  evidence_quote: "suggest that bad news is not reaching the decision-maker"
+- id: d03-partial-option
+  statement: The cheaper, more reversible partial option deserves a real comparison.
+  dimension: alternatives
+  salience: core
+  explicit: true
+  evidence_quote: "The partial option from another vendor is cheaper and more reversible"
+- id: d03-independent-review
+  statement: Commission an independent review before approving more money.
+  dimension: evidence
+  salience: supporting
+  explicit: true
+  evidence_quote: "Elena should commission an independent review before approving more money"
+- id: d03-deadline
+  statement: The 2027 end of support limits how long a pause can last.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "The 2027 end of support sets a real deadline"

@@ -1,0 +1,47 @@
+# Utilitarian source pack (secular consequentialist ethics).
+#
+# Added 2026-11-25 for secular-only mode and the moral-pluralism test. Text
+# copied verbatim from John Stuart Mill, Utilitarianism (1863, public
+# domain), Chapter 2, at the URL below, by an automated reader instructed to
+# copy exactly. The reader quoted clauses rather than whole sentences where
+# a sentence was long; the notes give the sentence context.
+
+- id: mill-utilitarianism-greatest-happiness
+  tradition: utilitarian
+  dimension_tags: [moral_wisdom_counsel, stakeholders]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "actions are right in proportion as they tend to promote happiness, wrong
+    as they tend to produce the reverse of happiness"
+  locator: "Utilitarianism, Chapter 2 (What Utilitarianism Is)"
+  source_title: "Utilitarianism"
+  translator_or_edition: "John Stuart Mill, 1863"
+  source_url: "https://www.marxists.org/reference/archive/mill-john-stuart/1863/utility/ch02.htm"
+  notes: >
+    The clause completes the sentence "The creed which accepts as the
+    foundation of morals, Utility, or the Greatest Happiness Principle,
+    holds that ...". Gives the Moral and Wisdom Counsel dimension a
+    consequence-weighing voice to set against the Kantian and Gita packs,
+    which judge the act rather than its results.
+
+- id: mill-utilitarianism-impartial-spectator
+  tradition: utilitarian
+  dimension_tags: [stakeholders, moral_wisdom_counsel, bias_audit, virtues_character]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "As between his own happiness and that of others, utilitarianism requires
+    him to be as strictly impartial as a disinterested and benevolent
+    spectator."
+  locator: "Utilitarianism, Chapter 2 (What Utilitarianism Is)"
+  source_title: "Utilitarianism"
+  translator_or_edition: "John Stuart Mill, 1863"
+  source_url: "https://www.marxists.org/reference/archive/mill-john-stuart/1863/utility/ch02.htm"
+  notes: >
+    The impartiality requirement: the decision-maker's own interests (a
+    bonus, a reputation, a promise to the board) count no more than anyone
+    else's. Relevant to Stakeholders and, as a check on self-interest, to
+    Bias Audit. Also tagged for Virtues and Character (2026-11-25): it states
+    a disposition asked of the agent, and without it secular mode offered
+    that dimension a single source.

@@ -1,0 +1,97 @@
+# Professional and public standards source pack.
+#
+# The specification lists professional ethics among the traditions the
+# advisor should draw on. This pack starts with the NIST AI Risk Management
+# Framework (AI RMF 1.0), a US government publication. It strengthens the AI
+# and Analytics Audit dimension, which the benchmark shortlist covers
+# thinly, and gives secular mode a standards-based voice.
+#
+# The quotations below were copied from the NIST PDF on 2026-11-25 by an
+# automated reader instructed to copy exactly, with the printed page numbers
+# taken from the page footers. The reader found no copyright notice in the
+# front matter. Appendix C (Human-AI Interaction) could not be read
+# verbatim and is NOT used here.
+#
+# Design caveat: the AI RMF is a voluntary framework for organizations that
+# build or deploy AI systems. Applying it to a single manager's use of a
+# dashboard or model in one decision is this project's adaptation.
+
+- id: nist-ai-rmf-trustworthy-characteristics
+  tradition: professional_standards
+  dimension_tags: [ai_analytics_audit, stakeholders]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "Characteristics of trustworthy AI systems include: valid and reliable,
+    safe, secure and resilient, accountable and transparent, explainable and
+    interpretable, privacy-enhanced, and fair with harmful bias managed."
+    "Creating trustworthy AI requires balancing each of these characteristics
+    based on the AI system’s context of use."
+  locator: "Section 3, p. 12"
+  source_title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+  translator_or_edition: "National Institute of Standards and Technology (2023). NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1"
+  source_url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  notes: >
+    The Executive Summary (p. 3) words the last item slightly differently
+    ("fair with their harmful biases managed"); the Section 3 wording is
+    used here. Gives the AI and Analytics Audit a checklist of properties to
+    ask about, and the second sentence supports treating them as tradeoffs
+    in context rather than a pass/fail list.
+
+- id: nist-ai-rmf-human-cognitive-bias
+  tradition: professional_standards
+  dimension_tags: [ai_analytics_audit, bias_audit]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "AI systems are often perceived as being more objective than humans"
+    (Section 1.1, p. 4). "Human-cognitive biases are omnipresent in
+    decision-making processes across the AI lifecycle" (Section 3.7, p. 18).
+  locator: "Section 1.1, p. 4; Section 3.7, p. 18"
+  source_title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+  translator_or_edition: "National Institute of Standards and Technology (2023). NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1"
+  source_url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  notes: >
+    Both are sentence fragments, quoted as fragments. The framework does not
+    use the terms automation bias or over-reliance in the parts that were
+    read; for those findings cite Skitka et al. (1999) and Logg et al.
+    (2019) instead.
+
+- id: nist-ai-rmf-human-oversight
+  tradition: professional_standards
+  dimension_tags: [ai_analytics_audit, stakeholders, evidence]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "Processes for human oversight are defined, assessed, and documented"
+    (MAP 3.5, p. 27). "define and differentiate roles and responsibilities
+    for human-AI configurations" (GOVERN 3.2, p. 23). "Human judgment should
+    be employed when deciding on the specific metrics" (Section 3, p. 12).
+  locator: "MAP 3.5, p. 27; GOVERN 3.2, p. 23; Section 3, p. 12"
+  source_title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+  translator_or_edition: "National Institute of Standards and Technology (2023). NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1"
+  source_url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  notes: >
+    Supports the advisor's question of who checks an analytic output before
+    it drives a decision, and who is accountable if it is wrong. These are
+    category and subcategory statements from the framework's Core, written
+    for organizations; they are applied here to a single decision.
+
+- id: nist-ai-rmf-measurement-limits
+  tradition: professional_standards
+  dimension_tags: [ai_analytics_audit, evidence]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "AI risks or failures that are not well-defined or adequately understood
+    are difficult to measure" (Section 1.2.1, p. 5). "While the AI RMF can be
+    used to prioritize risk, it does not prescribe risk tolerance."
+    (Section 1.2.2, p. 7).
+  locator: "Section 1.2.1, p. 5; Section 1.2.2, p. 7"
+  source_title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+  translator_or_edition: "National Institute of Standards and Technology (2023). NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1"
+  source_url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  notes: >
+    Supports stating plainly when a model's or dashboard's error rate is
+    unknown, and leaving the choice of acceptable risk to the accountable
+    person rather than the advisor.

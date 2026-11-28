@@ -1,0 +1,72 @@
+# Spinoza source pack.
+#
+# Grounds the first two gates of the Spinoza-Popper Gateway (First-Kind
+# Recognition, Second-Kind Grounding). Text below was pulled live from the
+# R.H.M. Elwes public-domain translation of the Ethics (Project Gutenberg
+# ebook #920) during this build on 2026-11-06, not drafted from memory.
+#
+# IMPORTANT DESIGN NOTE, carried over from the Literature Survey (Doc I,
+# Section 8): Spinoza's own hierarchy ranks intuitive (third-kind) knowledge
+# ABOVE reason (second-kind) -- see Ethics Part V, Prop. 25, "the greatest
+# virtue of the mind." The Gateway's design, in which an initial intuition
+# must be GROUNDED IN reason before it can proceed, inverts that ordering.
+# That is a deliberate adaptation of Spinoza's framework to a validation
+# problem he was not himself addressing, not a literal application of his
+# epistemic ranking. Do not present Gate 1 -> Gate 2 as "what Spinoza says
+# you should do with intuition" in any user-facing explanation; say plainly
+# that it adapts his vocabulary, it does not reproduce his conclusion.
+
+- id: spinoza-e2p40s2-three-kinds-of-knowledge
+  tradition: spinoza
+  dimension_tags: [evidence, bias_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Spinoza distinguishes three kinds of knowledge in this scholium. The first,
+    which he calls "knowledge of the first kind," "opinion," or "imagination,"
+    comes from "the mere suggestions of experience" -- things encountered
+    casually and fragmentarily, without the intellect truly understanding
+    them. The second kind is reason: understanding a general property shared
+    by things, grasped through adequate ideas rather than fragmentary
+    impressions. The third kind he calls "intuition." He illustrates all three
+    with a simple proportion problem: a shopkeeper who has learned a rule for
+    finding a fourth proportional number is using first-kind knowledge; a
+    person who understands, from the general property of proportionals, why
+    that rule works is using second-kind knowledge (reason); and a person who
+    sees at once, from very simple numbers, what the fourth number must be,
+    without needing to run the rule at all, is using third-kind knowledge
+    (intuition).
+  locator: "Ethics, Part II, Proposition XL, Note (Scholium) II"
+  source_title: "Ethics (Spinoza)"
+  translator_or_edition: "R. H. M. Elwes translation, 1883"
+  source_url: "https://www.gutenberg.org/files/920/920.txt"
+  notes: >
+    Used for Gate 1 (capture the initial, not-yet-trusted intuition) and Gate
+    2 (force it to earn a rational foundation). The system should surface the
+    design-note above (Spinoza ranks intuition above reason) if a user asks
+    why the Gateway's gate order differs from Spinoza's own epistemic hierarchy.
+    Relabeled from quotation to paraphrase on 2026-11-25: the entry is a
+    summary written from the fetched Elwes text, with short phrases in
+    quotation marks, not a continuous quotation. The quoted phrases were
+    copied from that text.
+
+- id: spinoza-e5p25-third-kind-highest-virtue
+  tradition: spinoza
+  dimension_tags: [reflection_learning, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "The highest endeavour of the mind, and the highest virtue is to
+    understand things by the third kind of knowledge."
+  locator: "Part V, Prop. XXV"
+  source_title: "Ethics (Spinoza)"
+  translator_or_edition: "R. H. M. Elwes translation, Project Gutenberg ebook #975"
+  source_url: "https://www.gutenberg.org/files/975/975.txt"
+  notes: >
+    Confirms that Spinoza ranks intuitive knowledge (the third kind) above
+    reason. The Spinoza-Popper Gateway places "third-kind judgment" after
+    reasoned grounding and a Popperian challenge; that ordering is this
+    project's adaptation of Spinoza's vocabulary, not his ranking, and must
+    be described that way. Fetched 2026-11-25 by an automated reader
+    instructed to copy exactly.
+

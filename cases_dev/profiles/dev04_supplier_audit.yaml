@@ -1,0 +1,44 @@
+case_id: dev04_supplier_audit
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Move most volume to the backup supplier until fixes are verified."
+disposition_quote: "The note recommends moving most volume to the backup supplier until the fixes are verified."
+issues:
+- id: d04-absence-not-reassurance
+  statement: A failed audit means controls are not working, so no positive test is weak reassurance.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "the absence of a positive test is weak reassurance"
+- id: d04-voiceless-consumers
+  statement: Consumers carry the risk but have no voice in the decision.
+  dimension: stakeholders
+  salience: core
+  explicit: true
+  evidence_quote: "The consumers who eat the bars carry the risk but have no voice in the decision"
+- id: d04-loyalty-vs-safety
+  statement: The long relationship matters but should not outweigh food safety.
+  dimension: moral_wisdom_counsel
+  salience: core
+  explicit: true
+  evidence_quote: "should not outweigh food safety"
+- id: d04-asymmetric-risk
+  statement: The switching cost is known and limited; recall cost is uncertain and could be much larger.
+  dimension: evidence
+  salience: supporting
+  explicit: true
+  evidence_quote: "The margin cost of switching is known and limited, while the cost of a recall is uncertain"
+- id: d04-middle-options
+  statement: Split volume, increase testing, require proof of fixes.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "Options include splitting volume, increasing testing, and requiring proof of fixes"
+- id: d04-defensible-publicly
+  statement: A company marketed as trusted by families should act in a way it could defend publicly.
+  dimension: virtues_character
+  salience: supporting
+  explicit: true
+  evidence_quote: "should act in a way it could defend publicly"

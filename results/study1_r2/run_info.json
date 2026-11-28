@@ -1,0 +1,28 @@
+{
+  "started_utc": "2026-11-26T20:04:02+00:00",
+  "model": "claude-sonnet-5-5",
+  "conditions": [
+    "A",
+    "B"
+  ],
+  "traditions": "all",
+  "case_count": 24,
+  "python": "3.13.9",
+  "anthropic_package": "2.14.0",
+  "packages": {
+    "pydantic": "2.14.4",
+    "PyYAML": "6.0.4",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "anthropic": "2.14.0"
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "baseline_prompt_sha256": "e414d0d69b193c7b6d63d65708e3e2beb289a110ec718c065e99c67ea60f4e34",
+  "sampling": "provider default temperature; no seed",
+  "dimension_workers": "4",
+  "retriever": "tfidf",
+  "advisor_prompts_sha256": "4d5e834e8497995c97ce1e8466032daf720729160a5e9618a7214091720b6c2a",
+  "judge_prompts_sha256": "d7ce519115df09be0bc3d2d8586f2670ef549d19586df4f9a51185b6b64a64c0",
+  "knowledge_base_sha256": "efdc046b5b377d505cc1ef43d018b0ab745dd410950d67c7523f75402e5c60c0"
+}

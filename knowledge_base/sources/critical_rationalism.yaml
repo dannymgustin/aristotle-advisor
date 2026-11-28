@@ -1,0 +1,92 @@
+# Popper (critical rationalism) source pack.
+#
+# Grounds the Popperian Challenge step of the Spinoza-Popper Gateway (the
+# memorandum's Strongest Dissenting Case), and supports the Evidence and
+# Bias Audit dimensions on confirmation-seeking.
+#
+# Popper's text is in copyright, so every entry is a PARAPHRASE. Each was
+# checked on 2026-11-25 against an online copy of Chapter 1 of Conjectures
+# and Refutations ("Science: Conjectures and Refutations"), read by an
+# automated reader instructed to report the numbered conclusions faithfully.
+# The online copy gives 1957 in its header and the 1962 Basic Books edition
+# in its footnote; the chapter was a 1953 lecture first published in 1957.
+# Cite the book edition. Check page numbers against a print copy before
+# quoting page numbers in the report.
+#
+# Design caveat: Popper wrote about the demarcation of scientific theories,
+# not about management decisions. Applying his test to a decision-maker's
+# beliefs about a case is this project's adaptation, and the Gateway's
+# prompts say so.
+
+- id: popper-1963-falsifiability-criterion
+  tradition: critical_rationalism
+  dimension_tags: [evidence, reflection_learning]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Popper argues that a theory which no conceivable event could refute is
+    not scientific, and that being irrefutable is a weakness of a theory,
+    not a strength. A good theory forbids certain things to happen, and the
+    more it forbids the better it is. Every genuine test of a theory is an
+    attempt to falsify or refute it, and theories differ in how testable
+    they are. He sums this up: "the criterion of the scientific status of a
+    theory is its falsifiability, or refutability, or testability."
+  locator: "Chapter 1, Section I, numbered conclusions (3) to (5) and the summary sentence after (7)"
+  source_title: "Science: Conjectures and Refutations"
+  translator_or_edition: "Popper, K. R. (1963). Conjectures and refutations: The growth of scientific knowledge (Chapter 1). Routledge and Kegan Paul. US edition: Basic Books, 1962."
+  source_url: "https://bertie.ccsu.edu/naturesci/PhilSci/PopperArticle.html"
+  notes: >
+    The quoted summary sentence was copied exactly by the reader (italicized
+    in the source). Used by the Popperian Challenge to ask, of each claim the
+    advice rests on, what observation would show it to be wrong. A claim
+    that nothing could contradict is flagged as a weakness of the advice,
+    not as settled.
+
+- id: popper-1963-risky-predictions
+  tradition: critical_rationalism
+  dimension_tags: [evidence, bias_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Popper observes that it is easy to find confirmations for nearly any
+    theory if one looks for them. Confirmations should count only when they
+    come from risky predictions: predictions that could have failed,
+    because without the theory one would have expected an outcome that
+    contradicts it. Confirming evidence should not count except as the
+    result of a genuine test, a serious but unsuccessful attempt to falsify
+    the theory, which he calls corroborating evidence.
+  locator: "Chapter 1, Section I, numbered conclusions (1), (2) and (6)"
+  source_title: "Science: Conjectures and Refutations"
+  translator_or_edition: "Popper, K. R. (1963). Conjectures and refutations: The growth of scientific knowledge (Chapter 1). Routledge and Kegan Paul. US edition: Basic Books, 1962."
+  source_url: "https://bertie.ccsu.edu/naturesci/PhilSci/PopperArticle.html"
+  notes: >
+    Practical use: evidence that a plan is working counts for little if it
+    is the evidence one would have seen anyway. The dissenting case and the
+    Evidence dimension ask which facts in the case would have looked
+    different if the decision-maker's belief were false. Related to
+    confirmation bias in the Bias Audit, but Popper's point is about the
+    logic of testing, not a psychological finding.
+
+- id: popper-1963-ad-hoc-rescue
+  tradition: critical_rationalism
+  dimension_tags: [bias_audit, reflection_learning, evidence]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Popper notes that some genuinely testable theories, once found to be
+    false, are still upheld, either by introducing an auxiliary assumption
+    ad hoc or by reinterpreting the theory ad hoc so that it escapes
+    refutation. Such a move is always possible, but it rescues the theory
+    only at the price of destroying, or at least lowering, its scientific
+    status. He later called this a conventionalist twist or conventionalist
+    stratagem.
+  locator: "Chapter 1, Section I, numbered conclusion (7)"
+  source_title: "Science: Conjectures and Refutations"
+  translator_or_edition: "Popper, K. R. (1963). Conjectures and refutations: The growth of scientific knowledge (Chapter 1). Routledge and Kegan Paul. US edition: Basic Books, 1962."
+  source_url: "https://bertie.ccsu.edu/naturesci/PhilSci/PopperArticle.html"
+  notes: >
+    Practical use: when results contradict a plan, explaining them away
+    with a new, untested excuse keeps the plan but weakens the case for it.
+    The Reflection and Learning dimension uses this to separate honest
+    revision of assumptions (double-loop learning) from rescuing a
+    commitment after the fact.

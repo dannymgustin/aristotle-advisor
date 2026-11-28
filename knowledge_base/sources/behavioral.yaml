@@ -1,0 +1,163 @@
+# Behavioral science source pack.
+#
+# Grounds the Bias Audit and Reflection & Learning dimensions. These are
+# modern, copyrighted sources, so every entry here is a PARAPHRASE with a
+# citation, never a verbatim quotation -- consistent with the project's own
+# "no fabricated quotations; distinguish quotation/paraphrase/interpretation"
+# requirement. Citations below were independently verified (author names,
+# year, venue) during the Literature Survey (Doc I) research pass on
+# 2026-11-06, not drafted from memory alone.
+
+- id: tversky-kahneman-1974-heuristics-and-biases
+  tradition: behavioral
+  dimension_tags: [bias_audit, evidence]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Tversky and Kahneman show that people judge probabilities and predict
+    values using a limited number of mental shortcuts (heuristics) instead
+    of formal probabilistic reasoning. They describe three:
+    representativeness (judging how likely something is by how closely it
+    resembles a stereotype or category), availability (judging frequency
+    or likelihood by how easily examples come to mind), and adjustment
+    from an anchor (starting from an initial value and adjusting too
+    little, even when that value is arbitrary). These heuristics are
+    economical and usually effective, but they lead to systematic and
+    predictable errors.
+  locator: "pp. 1124, 1128, 1131"
+  source_title: "Judgment under Uncertainty: Heuristics and Biases"
+  translator_or_edition: "Tversky, A., & Kahneman, D. (1974). Science, 185(4157), 1124-1131."
+  source_url: "https://doi.org/10.1126/science.185.4157.1124"
+  notes: >
+    Core citation for the Bias Audit dimension's representativeness /
+    availability / anchoring checks. Checked against the full article on
+    2026-11-16; the paraphrase needed no substantive change. Paraphrase
+    only; do not quote the article at length.
+
+- id: simon-1955-bounded-rationality
+  tradition: behavioral
+  dimension_tags: [bias_audit, evidence, alternatives]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Herbert Simon proposes replacing the "economic man" of traditional
+    theory, who knows the available options and can compute the best one,
+    with a model of rational choice that fits the information and
+    computing capacity that people actually have. In his model the chooser
+    sorts outcomes into satisfactory and unsatisfactory against an
+    aspiration level, examines alternatives one after another, and can
+    take the first satisfactory one instead of searching for the best.
+    The aspiration level itself moves: it tends to rise when satisfactory
+    alternatives are easy to find and to fall when they are hard to find.
+    The paper is a theoretical model, not an experiment.
+  locator: "pp. 99, 104-105, 110-111, 114"
+  source_title: "A Behavioral Model of Rational Choice"
+  translator_or_edition: "Simon, H. A. (1955). The Quarterly Journal of Economics, 69(1), 99-118."
+  source_url: "https://academic.oup.com/qje/article/69/1/99/1919737"
+  notes: >
+    Checked against the full article on 2026-11-16 and corrected. The
+    earlier version of this entry put the word "satisfice" in quotation
+    marks and described the paper as a finding about what people do.
+    Neither "satisfice" nor "bounded rationality" appears in this 1955
+    paper; both terms come from Simon's later writing, and this paper
+    proposes a model. The entry id keeps "bounded-rationality" as a
+    familiar label for the idea, not as a term from the text. Relevant to
+    the Alternatives dimension: stopping at the first satisfactory option
+    is exactly the behavior it looks for.
+
+- id: kahneman-lovallo-sibony-2011-bias-checklist
+  tradition: behavioral
+  dimension_tags: [bias_audit]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Kahneman, Lovallo, and Sibony argue that executives cannot reliably
+    detect bias in their own reasoning, so bias has to be caught at the
+    level of the decision process rather than through individual
+    self-awareness. They propose a checklist of twelve questions a reviewer
+    should ask about someone else's recommendation before a decision is
+    made, covering matters such as whether self-interest or attachment to
+    the proposal is behind the recommendation and whether the team has
+    anchored on a number.
+  locator: "HBR reprint R1106B, pp. 4 and 6 (own biases; independent reviewers); checklist questions 1, 2 and 7 on pp. 6-8"
+  source_title: "Before You Make That Big Decision..."
+  translator_or_edition: "Kahneman, D., Lovallo, D., & Sibony, O. (2011, June). Harvard Business Review, 89(6), 50-60."
+  source_url: "https://hbr.org/2011/06/the-big-idea-before-you-make-that-big-decision"
+  notes: >
+    Checked on 2026-11-26 against the full article (HBR reprint R1106B, a
+    course-reading copy). Supported: executives cannot do much about their
+    own biases (p. 4); reviewers should be independent of the team (p. 6);
+    the twelve questions include self-interest (Q1, p. 6), a team that has
+    fallen in love with its proposal (Q2, p. 6) and where the numbers came
+    from, i.e. anchoring (Q7, p. 8). There is NO checklist question asking
+    whether an independent team would reach the same recommendation; the
+    independence point is general advice on p. 6. Locator pages are the
+    reprint's; the printed issue runs pp. 50-60, so map pages before
+    quoting from the journal.
+
+- id: argyris-schon-1978-double-loop-learning
+  tradition: behavioral
+  dimension_tags: [reflection_learning]
+  content_type: paraphrase
+  verification_status: paraphrase_with_citation
+  text: >
+    Argyris and Schon distinguish single-loop learning, in which an error is
+    corrected so the organization can carry on with its present policies and
+    objectives, from double-loop learning, in which correcting the error
+    means modifying those underlying norms, policies and objectives
+    themselves. In Argyris's wider work, double-loop learning is hard
+    because the usual way people reason under pressure is defensive: it
+    protects the assumptions that double-loop learning would question.
+  locator: null
+  source_title: "Organizational Learning: A Theory of Action Perspective"
+  translator_or_edition: "Argyris, C., & Schon, D. A. (1978). Organizational learning: A theory of action perspective. Reading, MA: Addison-Wesley."
+  source_url: null
+  notes: >
+    Core citation for the Reflection & Learning dimension. Per the
+    Literature Survey (Doc I, Section 6), no published source yet bridges
+    this theory to AI-assisted decision support by name -- the Reflection &
+    Learning dimension's design is this project's own synthesis of
+    double-loop learning with AI-generated reflective prompting (compare
+    Cornelissen et al. 2022's "reflection machines," which asks similar
+    probing questions but does not cite Argyris or Schon). Document that
+    lineage honestly in any user-facing or academic writeup of this
+    dimension rather than implying it is an established combined approach.
+    Wording revised 2026-11-26 after a check against a secondary source that
+    quotes the 1978 book with page numbers (pp. 2-3 for the two definitions):
+    "governing variables" belongs to their 1974 framework, and the earlier
+    claims that most organizational learning stays single-loop and that the
+    reason is discomfort were not supported. Still not checked against the
+    book itself.
+
+- id: heath-2013-decisive-widen-options
+  tradition: behavioral
+  dimension_tags: [alternatives]
+  content_type: paraphrase
+  verification_status: paraphrase_with_citation
+  text: >
+    Chip and Dan Heath name narrow framing as one of four "villains" of
+    decision making, in life and work: treating a decision as a single
+    yes-or-no choice ("whether or not") instead of a choice among several
+    real options. Their first remedy is to widen the options before
+    choosing, for example by asking what you would do if the current
+    options were unavailable, by considering what else the same money and
+    time could buy, and by looking for someone who has already solved the
+    same problem. Their wider process also asks decision-makers to
+    reality-test their assumptions, get some distance before deciding, and
+    prepare to be wrong.
+  locator: null
+  source_title: "Decisive: How to Make Better Choices in Life and Work"
+  translator_or_edition: "Heath, C., & Heath, D. (2013). Crown Business."
+  source_url: null
+  notes: >
+    Core practical source for the Alternatives dimension: a "whether or
+    not" framing is itself the warning sign the dimension looks for.
+    Citation metadata verified in the Literature Survey; the paraphrase was
+    written from general knowledge of the book, not re-read during this
+    build. Revised 2026-11-26 after checking secondary sources (an author
+    interview and two summaries): "the most common flaw in organizational
+    decisions" was not supported and was removed; the four villains, the
+    WRAP steps, the vanishing-options test, opportunity cost and "find
+    someone who has solved your problem" were supported. Not checked
+    against the book itself.
+

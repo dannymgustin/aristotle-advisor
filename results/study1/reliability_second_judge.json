@@ -1,0 +1,33 @@
+{
+  "mode": "claude-fable-5-2",
+  "model": "claude-fable-5-2",
+  "all": {
+    "n": 747,
+    "percent_agreement": 0.8018741633199464,
+    "cohens_kappa": 0.6750360071720407,
+    "weighted_kappa_linear": 0.7397053214482476
+  },
+  "by_condition": {
+    "A": {
+      "n": 249,
+      "percent_agreement": 0.8393574297188755,
+      "cohens_kappa": 0.7438008025517029,
+      "weighted_kappa_linear": 0.7991287512100678
+    },
+    "B": {
+      "n": 249,
+      "percent_agreement": 0.7590361445783133,
+      "cohens_kappa": 0.6157802695195969,
+      "weighted_kappa_linear": 0.6901700539195355
+    },
+    "C": {
+      "n": 249,
+      "percent_agreement": 0.8072289156626506,
+      "cohens_kappa": 0.6562751639249971,
+      "weighted_kappa_linear": 0.7173799952707496
+    }
+  },
+  "outputs": 72,
+  "recall_correlation": 0.8995939996888069,
+  "mean_abs_recall_difference": 0.09056888327721661
+}

@@ -1,0 +1,44 @@
+case_id: dev07_safety_logs
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Report to compliance within the policy deadline."
+disposition_quote: "The note recommends reporting to compliance within the policy deadline."
+issues:
+- id: d07-policy-deadline
+  statement: The five-day reporting policy rules out waiting until after the award.
+  dimension: moral_wisdom_counsel
+  salience: core
+  explicit: true
+  evidence_quote: "waiting until after the award is not a legitimate option"
+- id: d07-conflict-of-interest
+  statement: Friendship with Ray and her bonus give Ilse a conflict of interest.
+  dimension: virtues_character
+  salience: core
+  explicit: true
+  evidence_quote: "she should recognize that conflict of interest"
+- id: d07-calling-ray
+  statement: Calling Ray first could compromise an investigation.
+  dimension: alternatives
+  salience: core
+  explicit: true
+  evidence_quote: "Calling Ray first could compromise an investigation"
+- id: d07-operators-at-risk
+  statement: Forklift operators face real danger and cannot speak up safely.
+  dimension: stakeholders
+  salience: core
+  explicit: true
+  evidence_quote: "The forklift operators are exposed to real danger"
+- id: d07-record-may-be-distorted
+  statement: The 900-day record could itself be distorted if the logs are false.
+  dimension: evidence
+  salience: supporting
+  explicit: true
+  evidence_quote: "The 900-day record is itself evidence that could be distorted"
+- id: d07-discreet-report
+  statement: Report while asking for discretion and postponing rather than cancelling the award.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "asking that the inquiry be handled discreetly and that the award be postponed"

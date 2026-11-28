@@ -1,0 +1,44 @@
+case_id: dev08_bakery_pricing
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis. Tests that the AI and Analytics Audit says there is no analytic input rather than inventing one."
+expert_disposition: "A moderate increase, watching daily totals for a few weeks."
+disposition_quote: "The note recommends a moderate increase with a plan to watch daily totals"
+issues:
+- id: d08-no-price-data
+  statement: There is almost no data on price response, so any estimate is a guess.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "Ana has almost no data on how customers respond to prices"
+- id: d08-no-analytics
+  statement: There is no model or dashboard in this decision, and the analysis should not invent one.
+  dimension: ai_analytics_audit
+  salience: core
+  explicit: true
+  evidence_quote: "There is no model, dashboard or algorithm in this decision"
+- id: d08-competing-stakes
+  statement: Regular customers on fixed incomes and underpaid employees have conflicting stakes.
+  dimension: stakeholders
+  salience: core
+  explicit: true
+  evidence_quote: "their interests pull in different directions"
+- id: d08-competitor-reference
+  statement: The chain's price is a reference, not a ceiling.
+  dimension: evidence
+  salience: supporting
+  explicit: true
+  evidence_quote: "a useful reference but not a ceiling"
+- id: d08-test-options
+  statement: Test a smaller increase, raise some items only, or explain the increase to regulars.
+  dimension: alternatives
+  salience: core
+  explicit: true
+  evidence_quote: "She could test a smaller increase first, raise prices on some items only"
+- id: d08-watch-totals
+  statement: Watch daily totals after the change to learn the response.
+  dimension: reflection_learning
+  salience: supporting
+  explicit: true
+  evidence_quote: "a plan to watch daily totals for a few weeks"

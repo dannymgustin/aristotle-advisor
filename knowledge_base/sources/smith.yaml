@@ -1,0 +1,61 @@
+# Adam Smith source pack (The Theory of Moral Sentiments).
+#
+# Added 2026-11-25 because secular mode offered the Virtues and Character
+# dimension only two sources (retrieval audit, docs/RETRIEVAL_AUDIT.md).
+# Smith's account of prudence is a secular virtue ethics written about
+# commercial life, which suits management decisions directly.
+#
+# Text copied on 2026-11-25 from the Standard Ebooks edition by an
+# automated reader instructed to copy exactly. The page does not state
+# which edition its text follows; check against the Glasgow edition
+# (Raphael and Macfie, 1976) or a 1790 sixth-edition scan before quoting in
+# the report. Paragraph numbers are counted on that page and are expected
+# to match the Glasgow numbering (VI.i.7, VI.i.14, VI.i.15); confirm.
+
+- id: smith-tms-prudent-man-understanding
+  tradition: smith
+  dimension_tags: [virtues_character, evidence, bias_audit]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "The prudent man always studies seriously and earnestly to understand
+    whatever he professes to understand, and not merely to persuade other
+    people that he understands it; and though his talents may not always be
+    very brilliant, they are always perfectly genuine."
+  locator: "Part VI, Section I, paragraph 7"
+  source_title: "The Theory of Moral Sentiments"
+  translator_or_edition: "Adam Smith; Standard Ebooks edition (underlying edition not stated on the page)"
+  source_url: "https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments/text/section-6-1"
+  notes: >
+    A character standard for anyone presenting an analysis or a
+    recommendation: understanding rather than the appearance of it. Used by
+    Virtues and Character, and by Evidence and Bias Audit as a check on
+    claims of certainty that rest on presentation rather than knowledge.
+
+- id: smith-tms-superior-prudence
+  tradition: smith
+  dimension_tags: [virtues_character, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "It commands a certain cold esteem, but does not seem entitled to any
+    very ardent love or admiration." ... "Prudence is, in all these cases,
+    combined with many greater and more splendid virtues, with valour, with
+    extensive and strong benevolence, with a sacred regard to the rules of
+    justice, and all these supported by a proper degree of self-command."
+    "This superior prudence, when carried to the highest degree of
+    perfection, necessarily supposes the art, the talent, and the habit or
+    disposition of acting with the most perfect propriety in every possible
+    circumstance and situation."
+  locator: "Part VI, Section I, paragraphs 14 and 15"
+  source_title: "The Theory of Moral Sentiments"
+  translator_or_edition: "Adam Smith; Standard Ebooks edition (underlying edition not stated on the page)"
+  source_url: "https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments/text/section-6-1"
+  notes: >
+    The first sentence refers to prudence directed only at one's own health,
+    fortune, rank and reputation (paragraph 14), which Smith calls
+    respectable but not among the most ennobling virtues. The "..." marks a
+    gap. Smith contrasts it with a superior prudence joined to justice,
+    benevolence and self-command, which is close to Aristotle's phronesis
+    and gives secular mode a virtue-based voice: a decision that serves only
+    the decision-maker's own position earns at most "cold esteem".

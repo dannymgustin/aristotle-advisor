@@ -1,0 +1,29 @@
+# Bhagavad Gita source pack.
+#
+# Grounds the Moral & Wisdom Counsel dimension with the Gita's account of
+# acting rightly without attachment to outcome -- directly relevant to a
+# decision-maker weighing a choice whose consequences are uncertain. Text
+# pulled live from the Edwin Arnold translation ("The Song Celestial",
+# Project Gutenberg ebook #2388) during this build on 2026-11-06.
+
+- id: gita-ch2-action-without-attachment-to-fruits
+  tradition: gita
+  dimension_tags: [moral_wisdom_counsel, bias_audit]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "Find full reward of doing right in right! Let right deeds be thy
+    motive, not the fruit which comes from them... Yet, the right act is
+    less, far less, than the right-thinking mind."
+  locator: "Bhagavad Gita, Chapter II (Sankhya Yoga)"
+  source_title: "The Song Celestial, or Bhagavad-Gita"
+  translator_or_edition: "Edwin Arnold translation, Project Gutenberg ebook #2388"
+  source_url: "https://www.gutenberg.org/files/2388/2388.txt"
+  notes: >
+    Offered as a counterweight within the Moral & Wisdom Counsel dimension to
+    purely consequentialist framings: a decision-maker can be counseled to
+    evaluate the rightness of an action itself, not only its anticipated
+    payoff, which is a genuinely different lens than the Evidence or
+    Alternatives dimensions provide. Also relevant to Bias Audit, since
+    outcome bias (judging a past decision only by how it turned out) is a
+    well-documented distortion this verse speaks against directly.

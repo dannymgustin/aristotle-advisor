@@ -1,0 +1,81 @@
+case_id,condition,status,model,calls,input_tokens,output_tokens,truncated_calls,estimated_cost_usd,seconds,error,served_models
+193100,A,ok,claude-sonnet-5-5,1,4309,2537,0,0.034,23.6,,claude-sonnet-5-5
+193100,B,ok,claude-sonnet-5-5,13,99280,23016,0,0.4287,105.1,,claude-sonnet-5-5
+193100,C,ok,claude-sonnet-5-5,1,4643,6114,0,0.0704,56.9,,claude-sonnet-5-5
+193167,A,ok,claude-sonnet-5-5,1,3345,2879,0,0.0355,26.5,,claude-sonnet-5-5
+193167,B,ok,claude-sonnet-5-5,13,86922,24862,0,0.4225,118.0,,claude-sonnet-5-5
+193167,C,ok,claude-sonnet-5-5,1,3679,10481,0,0.1122,93.8,,claude-sonnet-5-5
+203269,A,ok,claude-sonnet-5-5,1,2350,2113,0,0.0258,19.7,,claude-sonnet-5-5
+203269,B,ok,claude-sonnet-5-5,13,72493,23153,0,0.3765,117.8,,claude-sonnet-5-5
+203269,C,ok,claude-sonnet-5-5,1,2684,8150,0,0.0869,74.7,,claude-sonnet-5-5
+203297,A,ok,claude-sonnet-5-5,1,3847,2952,0,0.0372,27.3,,claude-sonnet-5-5
+203297,B,ok,claude-sonnet-5-5,13,93343,25885,0,0.4455,115.3,,claude-sonnet-5-5
+203297,C,ok,claude-sonnet-5-5,1,4181,7664,0,0.085,69.3,,claude-sonnet-5-5
+213358,A,ok,claude-sonnet-5-5,1,3211,3501,0,0.0414,31.4,,claude-sonnet-5-5
+213358,B,ok,claude-sonnet-5-5,13,84699,23111,0,0.4005,110.8,,claude-sonnet-5-5
+213358,C,ok,claude-sonnet-5-5,1,3545,6924,0,0.0763,62.4,,claude-sonnet-5-5
+213376,A,ok,claude-sonnet-5-5,1,2180,2697,0,0.0313,25.9,,claude-sonnet-5-5
+213376,B,ok,claude-sonnet-5-5,13,70008,21801,0,0.358,107.2,,claude-sonnet-5-5
+213376,C,ok,claude-sonnet-5-5,1,2514,6260,0,0.0676,57.0,,claude-sonnet-5-5
+213380,A,ok,claude-sonnet-5-5,1,3521,3233,0,0.0394,29.6,,claude-sonnet-5-5
+213380,B,ok,claude-sonnet-5-5,13,86539,21329,0,0.3864,104.4,,claude-sonnet-5-5
+213380,C,ok,claude-sonnet-5-5,1,3855,6885,0,0.0766,63.9,,claude-sonnet-5-5
+213389,A,ok,claude-sonnet-5-5,1,1828,2847,0,0.0321,26.6,,claude-sonnet-5-5
+213389,B,ok,claude-sonnet-5-5,13,66674,23109,0,0.3644,106.3,,claude-sonnet-5-5
+213389,C,ok,claude-sonnet-5-5,1,2162,6189,0,0.0662,57.0,,claude-sonnet-5-5
+213409,A,ok,claude-sonnet-5-5,1,6284,8000,1,0.0926,65.2,,claude-sonnet-5-5
+213409,B,ok,claude-sonnet-5-5,13,125403,31700,0,0.5678,160.2,,claude-sonnet-5-5
+213409,C,ok,claude-sonnet-5-5,1,6618,17840,0,0.1916,145.8,,claude-sonnet-5-5
+213495,A,ok,claude-sonnet-5-5,1,2408,2682,0,0.0316,25.5,,claude-sonnet-5-5
+213495,B,ok,claude-sonnet-5-5,13,73971,22923,0,0.3772,107.7,,claude-sonnet-5-5
+213495,C,ok,claude-sonnet-5-5,1,2742,6836,0,0.0738,59.7,,claude-sonnet-5-5
+223564,A,ok,claude-sonnet-5-5,1,3064,2828,0,0.0344,25.1,,claude-sonnet-5-5
+223564,B,ok,claude-sonnet-5-5,13,81372,24788,0,0.4106,119.4,,claude-sonnet-5-5
+223564,C,ok,claude-sonnet-5-5,1,3398,9215,0,0.0989,80.9,,claude-sonnet-5-5
+233629,A,ok,claude-sonnet-5-5,1,2237,2911,0,0.0336,22.3,,claude-sonnet-5-5
+233629,B,ok,claude-sonnet-5-5,13,72758,24037,0,0.3859,107.5,,claude-sonnet-5-5
+233629,C,ok,claude-sonnet-5-5,1,2571,9159,0,0.0967,78.4,,claude-sonnet-5-5
+233676,A,ok,claude-sonnet-5-5,1,2871,3903,0,0.0448,34.5,,claude-sonnet-5-5
+233676,B,ok,claude-sonnet-5-5,13,81830,25500,0,0.4187,117.2,,claude-sonnet-5-5
+233676,C,ok,claude-sonnet-5-5,1,3205,12274,0,0.1292,107.0,,claude-sonnet-5-5
+233750,A,ok,claude-sonnet-5-5,1,5795,3023,0,0.0418,27.6,,claude-sonnet-5-5
+233750,B,ok,claude-sonnet-5-5,13,119464,25128,0,0.4902,112.3,,claude-sonnet-5-5
+233750,C,ok,claude-sonnet-5-5,1,6129,6254,0,0.0748,54.7,,claude-sonnet-5-5
+243794,A,ok,claude-sonnet-5-5,1,3789,3924,0,0.0468,36.5,,claude-sonnet-5-5
+243794,B,ok,claude-sonnet-5-5,13,91651,24782,0,0.4311,119.9,,claude-sonnet-5-5
+243794,C,ok,claude-sonnet-5-5,1,4123,9313,0,0.1014,81.4,,claude-sonnet-5-5
+243831,A,ok,claude-sonnet-5-5,1,4631,3022,0,0.0395,26.5,,claude-sonnet-5-5
+243831,B,ok,claude-sonnet-5-5,13,103231,23883,0,0.4453,112.8,,claude-sonnet-5-5
+243831,C,ok,claude-sonnet-5-5,1,4965,7930,0,0.0892,73.0,,claude-sonnet-5-5
+253968,A,ok,claude-sonnet-5-5,1,4635,3014,0,0.0394,27.2,,claude-sonnet-5-5
+253968,B,ok,claude-sonnet-5-5,13,103631,24718,0,0.4544,110.4,,claude-sonnet-5-5
+253968,C,ok,claude-sonnet-5-5,1,4969,9243,0,0.1024,84.0,,claude-sonnet-5-5
+253969,A,ok,claude-sonnet-5-5,1,7140,3843,0,0.0527,33.4,,claude-sonnet-5-5
+253969,B,ok,claude-sonnet-5-5,13,136151,26324,0,0.5355,120.4,,claude-sonnet-5-5
+253969,C,ok,claude-sonnet-5-5,1,7474,7338,0,0.0883,64.0,,claude-sonnet-5-5
+254025,A,ok,claude-sonnet-5-5,1,2478,3695,0,0.0419,32.0,,claude-sonnet-5-5
+254025,B,ok,claude-sonnet-5-5,13,74678,26543,0,0.4148,128.2,,claude-sonnet-5-5
+254025,C,ok,claude-sonnet-5-5,1,2812,9186,0,0.0975,78.2,,claude-sonnet-5-5
+254064,A,ok,claude-sonnet-5-5,1,3904,3211,0,0.0399,29.7,,claude-sonnet-5-5
+254064,B,ok,claude-sonnet-5-5,13,94634,22986,0,0.4191,102.0,,claude-sonnet-5-5
+254064,C,ok,claude-sonnet-5-5,1,4238,7921,0,0.0877,70.8,,claude-sonnet-5-5
+264085,A,ok,claude-sonnet-5-5,1,5243,8000,1,0.0905,63.5,,claude-sonnet-5-5
+264085,B,ok,claude-sonnet-5-5,13,111405,30600,0,0.5288,136.8,,claude-sonnet-5-5
+264085,C,ok,claude-sonnet-5-5,1,5577,15021,0,0.1614,119.1,,claude-sonnet-5-5
+264098,A,ok,claude-sonnet-5-5,1,5626,3352,0,0.0448,29.6,,claude-sonnet-5-5
+264098,B,error,claude-sonnet-5-5,10,82365,20895,0,0.3737,78.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEq9z14zFbAYqADZ2rL'}",claude-sonnet-5-5
+264098,C,error,claude-sonnet-5-5,0,0,0,0,0.0,0.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqAynGmsSYQ72mHK9b'}",
+264105,A,error,claude-sonnet-5-5,0,0,0,0,0.0,0.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqBmAGiuaVKvyS6YEM'}",
+264105,B,error,claude-sonnet-5-5,0,0,0,0,0.0,0.8,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqF7634uJoEn1RFdXf'}",
+264105,C,error,claude-sonnet-5-5,0,0,0,0,0.0,0.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqG8bh74hhYzMxUpRD'}",
+264131,A,error,claude-sonnet-5-5,0,0,0,0,0.0,0.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqGtEPhBS1UkYTFcdB'}",
+264131,B,error,claude-sonnet-5-5,0,0,0,0,0.0,0.7,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqKp6Q9hXhtjvv3QUD'}",
+264131,C,error,claude-sonnet-5-5,0,0,0,0,0.0,0.2,"BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChSEqLXGjMVm27PxJA5sy'}",
+264098,B,ok,claude-sonnet-5-5,13,117372,25059,0,0.4853,115.3,,claude-sonnet-5-5
+264098,C,ok,claude-sonnet-5-5,1,5960,9931,0,0.1112,89.5,,claude-sonnet-5-5
+264105,A,ok,claude-sonnet-5-5,1,2467,2516,0,0.0301,24.1,,claude-sonnet-5-5
+264105,B,ok,claude-sonnet-5-5,13,74809,23889,0,0.3885,107.5,,claude-sonnet-5-5
+264105,C,ok,claude-sonnet-5-5,1,2801,6858,0,0.0742,62.5,,claude-sonnet-5-5
+264131,A,ok,claude-sonnet-5-5,1,3183,2775,0,0.0341,26.3,,claude-sonnet-5-5
+264131,B,ok,claude-sonnet-5-5,13,81459,21081,0,0.3737,100.9,,claude-sonnet-5-5
+264131,C,ok,claude-sonnet-5-5,1,3517,6758,0,0.0746,63.0,,claude-sonnet-5-5

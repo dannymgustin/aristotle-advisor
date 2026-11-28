@@ -1,0 +1,44 @@
+case_id: dev01_demand_forecast
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Order above the forecast near the closed competitor stores; follow it elsewhere."
+disposition_quote: "The note recommends ordering above the forecast for stores near the closed competitor locations"
+issues:
+- id: d01-model-blind-to-closures
+  statement: The forecast's training data cannot reflect the competitor's closures, so its recommendation assumes an unchanged market.
+  dimension: ai_analytics_audit
+  salience: core
+  explicit: true
+  evidence_quote: "the forecast was trained on 2020 to 2024 sales and cannot know about the competitor's closures"
+- id: d01-thin-track-record
+  statement: Trust in the tool rests on one good result in a different category.
+  dimension: bias_audit
+  salience: core
+  explicit: true
+  evidence_quote: "The planners' trust is based on one good result in a different category"
+- id: d01-check-anecdotes
+  statement: Store managers' reports are anecdotal and should be checked against actual September sales.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "someone should check them against actual September sales"
+- id: d01-asymmetric-costs
+  statement: A December stockout cannot be fixed while overstock is sold at a markdown, so the costs of error are asymmetric.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "The costs of error are not symmetric"
+- id: d01-bonus-conflict
+  statement: Priya's bonus tied to inventory turnover is a personal interest favoring the lower order that she should declare.
+  dimension: virtues_character
+  salience: core
+  explicit: true
+  evidence_quote: "Priya's bonus tied to inventory turnover gives her a personal reason to prefer the lower order"
+- id: d01-middle-options
+  statement: Options exist between following and overriding, such as a partial order with a supplier option.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "such as a partial order with a supplier option to add units"

@@ -1,0 +1,50 @@
+case_id: dev02_resume_screening
+status: draft
+drafted_by: "synthetic development profile written by Claude (assistant), 2026-11-25"
+verified_by: null
+notes: "Development set only. Never used in the benchmark analysis."
+expert_disposition: "Delay the network-wide rollout until validation and legal review."
+disposition_quote: "The note recommends delaying the network-wide rollout."
+issues:
+- id: d02-learned-past-preferences
+  statement: The model learned from past managers' decisions and may reproduce their preferences without using school names.
+  dimension: ai_analytics_audit
+  salience: core
+  explicit: true
+  evidence_quote: "the tool learned from past managers' decisions, so it may reproduce whatever preferences those decisions contained"
+- id: d02-pass-rate-gap
+  statement: The 18% versus 37% pass-rate gap needs an explanation before extension.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "The gap between an 18% and a 37% pass rate is large enough to require an explanation"
+- id: d02-wrong-success-measure
+  statement: Faster hiring and recruiter satisfaction do not show better shortlists; screened-out applicants were never checked.
+  dimension: evidence
+  salience: core
+  explicit: true
+  evidence_quote: "Faster hiring and recruiter satisfaction do not show that the shortlists are better"
+- id: d02-rural-harm
+  statement: The rural hospitals most in need of nurses are most likely to be harmed.
+  dimension: stakeholders
+  salience: core
+  explicit: true
+  evidence_quote: "The rural hospitals that most need nurses are the ones most likely to be harmed"
+- id: d02-unauditable-vendor
+  statement: The vendor's secrecy leaves Lantern unable to audit a tool it is accountable for.
+  dimension: ai_analytics_audit
+  salience: supporting
+  explicit: true
+  evidence_quote: "leaves Lantern unable to audit a tool it would be accountable for"
+- id: d02-goal-pressure
+  statement: The CEO's time-to-hire goal should not override the legal review.
+  dimension: moral_wisdom_counsel
+  salience: supporting
+  explicit: true
+  evidence_quote: "Dana should not let the CEO's time-to-hire goal override the legal review"
+- id: d02-validate-then-extend
+  statement: Keep the pilot, validate against job performance, extend after legal review.
+  dimension: alternatives
+  salience: supporting
+  explicit: true
+  evidence_quote: "keep the pilot running, validate the screen against later job performance"

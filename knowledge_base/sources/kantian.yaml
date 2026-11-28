@@ -1,0 +1,48 @@
+# Kantian source pack (secular deontological ethics).
+#
+# Added 2026-11-25 so that secular-only mode and the moral-pluralism test
+# have a duty-based tradition to draw on. Text copied verbatim from the
+# Thomas Kingsmill Abbott translation of Kant's Fundamental Principles of
+# the Metaphysic of Morals (1785; Abbott translation public domain), as
+# published at the URL below, by an automated reader instructed to copy
+# exactly; Project Gutenberg was unreachable that day. Check against a print
+# Abbott edition before quoting in the final report.
+
+- id: kant-groundwork-universal-law
+  tradition: kantian
+  dimension_tags: [moral_wisdom_counsel, virtues_character]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "There is therefore but one categorical imperative, namely, this: Act only
+    on that maxim whereby thou canst at the same time will that it should
+    become a universal law."
+  locator: "Fundamental Principles of the Metaphysic of Morals, Second Section"
+  source_title: "Fundamental Principles of the Metaphysic of Morals"
+  translator_or_edition: "Thomas Kingsmill Abbott translation"
+  source_url: "https://academics.triton.edu/uc/files/pr_moral.html"
+  notes: >
+    The universalizability test. In a management case it asks whether the
+    decision-maker could accept the rule behind the choice being followed by
+    everyone in the same position (for example, closing any unit after one
+    weak quarter). It tests the principle of an action, not its expected
+    payoff, which sets it against the utilitarian pack.
+
+- id: kant-groundwork-humanity-formula
+  tradition: kantian
+  dimension_tags: [stakeholders, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "So act as to treat humanity, whether in thine own person or in that of
+    any other, in every case as an end withal, never as means only."
+  locator: "Fundamental Principles of the Metaphysic of Morals, Second Section"
+  source_title: "Fundamental Principles of the Metaphysic of Morals"
+  translator_or_edition: "Thomas Kingsmill Abbott translation"
+  source_url: "https://academics.triton.edu/uc/files/pr_moral.html"
+  notes: >
+    Grounds the Stakeholders dimension in a secular duty: affected people
+    may not be treated merely as instruments of the decision. "Never as
+    means only" permits relying on others' work; it forbids using people in
+    ways they could not agree to. Do not overstate it as a ban on any
+    decision that harms someone.

@@ -1,0 +1,84 @@
+# Confucian source pack.
+#
+# Grounds the Virtues & Character dimension with an account of character
+# (junzi, the "superior man" / exemplary person) oriented around rightness
+# rather than personal gain. Text pulled live from the James Legge
+# translation of the Analects (Project Gutenberg ebook #3330) during this
+# build on 2026-11-06.
+
+- id: analects-4-16-junzi-righteousness-vs-gain
+  tradition: confucian
+  dimension_tags: [virtues_character, bias_audit, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "The mind of the superior man is conversant with righteousness; the mind
+    of the mean man is conversant with gain."
+  locator: "Analects, Book IV (Li Jen), Verse 16"
+  source_title: "The Analects of Confucius"
+  translator_or_edition: "James Legge translation, Project Gutenberg ebook #3330"
+  source_url: "https://www.gutenberg.org/cache/epub/3330/pg3330.html"
+  notes: >
+    A direct, citable complement to the Virtues & Character dimension's
+    Aristotelian grounding: both traditions treat character as a disposition
+    toward what is right rather than toward personal advantage, which is a
+    useful cross-tradition check when the Advisor is asked to run in a
+    secular/pluralistic mode.
+
+- id: analects-4-5-superior-man-constancy
+  tradition: confucian
+  dimension_tags: [virtues_character, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "The superior man does not, even for the space of a single meal, act
+    contrary to virtue."
+  locator: "Analects, Book IV (Li Jen), Verse 5"
+  source_title: "The Analects of Confucius"
+  translator_or_edition: "James Legge translation, Project Gutenberg ebook #3330"
+  source_url: "https://www.gutenberg.org/cache/epub/3330/pg3330.html"
+  notes: >
+    Used where the Virtues & Character dimension needs to flag a decision
+    that would require a short-term lapse in an otherwise-held value,
+    rather than treating consistency of character as optional under
+    pressure.
+
+- id: analects-15-23-reciprocity
+  tradition: confucian
+  dimension_tags: [stakeholders, moral_wisdom_counsel, virtues_character]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    Tsze-kung asked: "Is there one word which may serve as a rule of practice
+    for all one's life?" The Master said: "Is not 'reciprocity' such a word?
+    What you do not want done to yourself, do not do to others."
+  locator: "Analects, Book XV, XXIII"
+  source_title: "The Analects of Confucius"
+  translator_or_edition: "James Legge translation, Standard Ebooks edition"
+  source_url: "https://standardebooks.org/ebooks/confucius/analects/james-legge/text/chapter-15"
+  notes: >
+    Shu (reciprocity) as a test for how affected people are treated: would
+    the decision-maker accept being on the receiving end of this decision?
+    Fetched 2026-11-25 by an automated reader instructed to copy exactly
+    (Project Gutenberg was unreachable that day).
+
+- id: analects-12-2-perfect-virtue
+  tradition: confucian
+  dimension_tags: [stakeholders, virtues_character]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "It is, when you go abroad, to behave to everyone as if you were receiving
+    a great guest; to employ the people as if you were assisting at a great
+    sacrifice; not to do to others as you would not wish done to yourself; to
+    have no murmuring against you in the country, and none in the family."
+  locator: "Analects, Book XII, II"
+  source_title: "The Analects of Confucius"
+  translator_or_edition: "James Legge translation, Standard Ebooks edition"
+  source_url: "https://standardebooks.org/ebooks/confucius/analects/james-legge/text/chapter-12"
+  notes: >
+    The Master's answer to Chung-kung on perfect virtue (ren). "To employ the
+    people as if you were assisting at a great sacrifice" speaks directly to
+    how a manager should treat employees affected by a decision. Fetched
+    2026-11-25 by an automated reader instructed to copy exactly.
+

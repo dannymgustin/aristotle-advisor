@@ -1,0 +1,63 @@
+# Practical decision method source pack.
+#
+# Added 2026-11-25 after the retrieval audit (docs/RETRIEVAL_AUDIT.md)
+# showed the Alternatives dimension had only three tagged sources, too few
+# for retrieval to respond to the case. Franklin's 1772 letter to Priestley
+# is the classic statement of weighing reasons for and against a choice,
+# and it is in the public domain.
+#
+# Text copied on 2026-11-25 from Founders Online (US National Archives),
+# which transcribes the letter from The Papers of Benjamin Franklin, by an
+# automated reader instructed to copy exactly. The editorial notes on that
+# page are not used. Spelling and capitalization are Franklin's.
+
+- id: franklin-1772-reasons-not-present
+  tradition: practical_method
+  dimension_tags: [alternatives, bias_audit, evidence]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "When these difficult Cases occur, they are difficult chiefly because
+    while we have them under Consideration all the Reasons pro and con are
+    not present to the Mind at the same time; but sometimes one Set present
+    themselves, and at other times another, the first being out of Sight."
+  locator: "second paragraph"
+  source_title: "Benjamin Franklin to Joseph Priestley, 19 September 1772"
+  translator_or_edition: "The Papers of Benjamin Franklin, vol. 19 (Founders Online document 01-19-02-0200); page numbers to be confirmed against the print volume"
+  source_url: "https://founders.archives.gov/documents/Franklin/01-19-02-0200"
+  notes: >
+    Supports the Alternatives and Bias Audit point that the reasons a
+    decision-maker happens to be thinking of are not all the reasons there
+    are; whichever set is in view tends to decide. Compare availability in
+    Tversky and Kahneman (1974), which is a later, empirical account.
+
+- id: franklin-1772-prudential-algebra
+  tradition: practical_method
+  dimension_tags: [alternatives, reflection_learning]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "To get over this, my Way is, to divide half a Sheet of Paper by a Line
+    into two Columns, writing over the one Pro, and over the other Con. Then
+    during three or four Days Consideration I put down under the different
+    Heads short Hints of the different Motives that at different Times occur
+    to me for or against the Measure." ... "I endeavour to estimate their
+    respective Weights; and where I find two, one on each side, that seem
+    equal, I strike them both out:" ... "And tho’ the Weight of Reasons
+    cannot be taken with the Precision of Algebraic Quantities, yet when each
+    is thus considered separately and comparatively, and the whole lies
+    before me, I think I can judge better, and am less likely to make a rash
+    Step; and in fact I have found great Advantage from this kind of
+    Equation, in what may be called Moral or Prudential Algebra."
+  locator: "second paragraph"
+  source_title: "Benjamin Franklin to Joseph Priestley, 19 September 1772"
+  translator_or_edition: "The Papers of Benjamin Franklin, vol. 19 (Founders Online document 01-19-02-0200); page numbers to be confirmed against the print volume"
+  source_url: "https://founders.archives.gov/documents/Franklin/01-19-02-0200"
+  notes: >
+    Pieces separated by "..." are not consecutive in the letter. The last
+    piece was copied as two consecutive fragments ending "rash Step" and a
+    separate sentence beginning "and in fact"; they are joined here as in
+    the letter, but the joining punctuation should be checked against the
+    page. Supports taking several days over a reversible choice, writing
+    down reasons on both sides, and admitting that weighing them is a
+    judgment, not a calculation.

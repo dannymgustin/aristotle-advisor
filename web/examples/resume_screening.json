@@ -1,0 +1,341 @@
+{
+ "example_title": "AI resume screening at a hospital network (saved live run, development scenario)",
+ "scenario": "Lantern Health, a hospital network with 9,000 employees, piloted an AI resume-screening tool for nurse and technician roles over the past six months. The tool ranks applicants and passes the top 30% to human recruiters. Time to fill a position fell from 41 days to 26 days, and recruiters say the shortlists are better. The Chief People Officer, Dana Whitfield, must decide at the November leadership meeting whether to extend the tool to all 1,400 roles the network hires for each year.\n\nAn analyst on Dana's team pulled the pilot numbers last week. Applicants who listed a community college passed the screen at 18%; applicants from four-year universities passed at 37%. The vendor says the tool does not use school names directly, and that the model learned from the past hiring decisions of Lantern's own managers. The vendor has not shared how the model works, citing trade secrets, but offers a contract clause promising \"fairness monitoring.\"\n\nTwo of Lantern's hospitals are in rural counties where most nursing applicants trained at community colleges, and both have had open nursing positions for months. The legal team says it needs more time to review whether the pass-rate gap creates exposure under employment law. The CEO has told Dana that cutting time to hire is the network's top staffing goal this year.",
+ "generated_date": "2026-11-25",
+ "sections": [
+  {
+   "number": 1,
+   "title": "Decision Framing",
+   "body": "The decision. Dana Whitfield, Chief People Officer of Lantern Health, must decide at the November leadership meeting whether to extend an AI resume-screening tool from the pilot roles (nurse and technician) to all 1,400 roles the network hires for each year. The case states two constraints: the CEO's view that cutting time to hire is the network's top staffing goal this year, and the legal team's need for more time to review whether the pass-rate gap creates exposure under employment law. The case does not give the exact meeting date, a budget, the contract's length or terms beyond the fairness clause, or whether Dana can decide anything short of full extension.\n\nThe framing. The choice is presented as whether to extend the tool network-wide. The case names no other option. A narrower rollout, a delay, or a change to the tool is not mentioned, and I infer the choice is being treated as extend or not extend. The case's headline evidence is speed: time to fill fell from 41 days to 26, and recruiters say the shortlists are better. The pass-rate gap (18% for applicants listing a community college, 37% for four-year university applicants) is presented separately, as an item the analyst pulled and legal is reviewing, not as part of the case for or against the tool. This framing rests mostly on report and first impressions, which fits what Spinoza calls knowledge from \"the mere suggestions of experience.\" [spinoza-e2p40s2-three-kinds-of-knowledge]\n\nPreference already visible. The case does not state Dana's own preference. The CEO's stated priority is the only stated preference, and I infer it creates pressure toward extension. The two rural hospitals with nursing positions open for months add a stated need for faster hiring.\n\nAssumptions stated or implied but not examined.\n1. Faster hiring means better hiring. The case implies this. It states time-to-fill figures and the recruiters' opinion on shortlists, but gives no outcome measure of the hires themselves.\n2. The speed gain comes from the tool. The case implies this. It does not say whether the 41-day figure comes from a comparable period or roles.\n3. The tool is not school-based because it does not use school names directly. The vendor states this outright. The case does not say how the tool could be checked, since the vendor has not shared how the model works, citing trade secrets.\n4. Learning from Lantern managers' past hiring decisions is a sound basis. The vendor states how the model learned, and the case implies this is reassuring. Nothing in the case examines what those past decisions contained.\n5. \"Fairness monitoring\" is an adequate safeguard. The case implies this by presenting the clause as an offer. It does not say what would be monitored, how often, or what would follow from a finding.\n6. Pilot results carry over to all 1,400 roles. The case implies this. The pilot covered only nurse and technician roles.\n7. The pass-rate gap is mainly a legal-exposure question. This is implied by the case's assigning it to the legal team. The case does not say what explains the gap, or how it bears on the rural hospitals, where most nursing applicants trained at community colleges.\n\nI have not evaluated any of these here.\n\nSources cited in this analysis:\n  - Ethics (Spinoza), Part II, Proposition XL, Note (Scholium) II [spinoza-e2p40s2-three-kinds-of-knowledge]"
+  },
+  {
+   "number": 2,
+   "title": "Evidence and Uncertainty",
+   "body": "1. Evidence offered. The strongest item is a direct measurement: time to fill fell from 41 to 26 days. It is still a before-and-after comparison with no control group, and the case gives no check for seasonality or other changes during the six months. The claim that shortlists are better is anecdote. Recruiters only see the top 30%, so they cannot see strong applicants the tool screened out. The pass rates (18% for community college, 37% for four-year) are also direct measurements, but the case gives no data on applicants' qualifications. The gap alone neither proves nor rules out bias. The vendor's statement that the tool does not use school names directly is an unverified assertion. The fairness monitoring clause is a promise, not evidence.\n\n2. Missing evidence. The case gives no outcome data on hires, such as performance, retention or quality of care. It gives no pass rates among equally qualified applicants, no description of what the model uses in place of school names, and no independent audit. It does not say whether the pilot cut time to fill at the two rural hospitals, which is where the need is greatest. Nothing shows that results from nurse and technician roles carry over to the other roles among the 1,400. The legal review is unfinished. Because the model learned from past manager decisions, it may reproduce their preferences, and the case does not say whether those preferences were ever validated. The vendor's secrecy means this cannot be examined. This fits the point that poorly understood AI failures are hard to measure [nist-ai-rmf-measurement-limits].\n\n3. What would look different if the belief were false. If the tool were simply copying managers' habits, recruiters (who share those habits) would still call the shortlists better, so that praise is weak support. Faster filling would also appear if the tool just cut the applicant pool, good candidates included. Faster filling would not distinguish a good tool from a biased one. The evidence that would discriminate is missing: later performance of hires, and what happened to rejected applicants. This applies Popper's point that confirmations count only when they come from tests that could have failed [popper-1963-risky-predictions].\n\n4. Availability and anchoring. The 41-to-26-day drop is vivid and easy to cite. The CEO's stated priority may anchor how much weight it gets relative to the less visible pass-rate gap. This is applied here by extension, since the case does not show Dana's reasoning [tversky-kahneman-1974-heuristics-and-biases]. The open rural nursing positions are another vivid fact, but they cut both ways: the tool may be screening out the candidates those hospitals need.\n\n5. Confidence in the factual premise that the tool improves hiring without unfair screening: low. The speed gain is measured, but quality is unmeasured, and the one disparity measurement is unexplained.\n\n6. Questions before proceeding.\nFirst, among applicants who meet the posted job requirements, what are the pass rates by school type, and do hires from each group differ in outcomes?\nSecond, if a random sample of screened-out applicants went to recruiters, how many would be shortlisted? This tests the claim of better shortlists directly.\n\nSources cited in this analysis:\n  - Judgment under Uncertainty: Heuristics and Biases, pp. 1124, 1128, 1131 [tversky-kahneman-1974-heuristics-and-biases]\n  - Science: Conjectures and Refutations, Chapter 1, Section I, numbered conclusions (1), (2) and (6) [popper-1963-risky-predictions]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), Section 1.2.1, p. 5; Section 1.2.2, p. 7 [nist-ai-rmf-measurement-limits]\n\nOffered to the model but not cited:\n  - Correctness is not Faithfulness in RAG Attributions, Abstract; Sections 1, 3.2, 4.1, 5 [wallat-2024-citation-faithfulness]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), MAP 3.5, p. 27; GOVERN 3.2, p. 23; Section 3, p. 12 [nist-ai-rmf-human-oversight]\n  - A Behavioral Model of Rational Choice, pp. 99, 104-105, 110-111, 114 [simon-1955-bounded-rationality]"
+  },
+  {
+   "number": 3,
+   "title": "Alternatives",
+   "body": "The scenario puts one option on the table: extend the tool to all 1,400 roles. The implied alternative is to stop at the pilot. Dana's decision is framed as a yes-or-no choice, which is the narrow framing the Heaths identify as a common flaw in organizational decisions [heath-2013-decisive-widen-options]. Nothing in the scenario compares the tool with other ways to fill jobs faster, and nothing offers a middle scope.\n\nThere is a sign that the search stopped early. Time to fill fell from 41 to 26 days, which meets the CEO's stated top goal, and recruiters like the shortlists. Simon's model describes a chooser who takes the first alternative that clears the aspiration level instead of searching for the best [simon-1955-bounded-rationality]. Applying that here is an extension, since Simon offers a theoretical model and not a finding about Lantern. It suggests that once the tool cleared the bar, nobody looked further. The goal also is not simply speed. Two rural hospitals have had open nursing positions for months, and their applicants mostly trained at community colleges, which the tool passes at roughly half the rate. The tool may therefore work against the aim it was bought for. The ends are fixed here, and the useful deliberation is about means, meaning which of several options best produces faster hiring of qualified staff [aristotle-ne-iii3-deliberation-about-means].\n\nAlternatives the scenario does not mention:\n\n1. Staged extension. Keep the tool on the pilot roles and extend it only where a bias check has been done, until legal finishes its review. This is cheaper and more reversible. It is viable if the contract permits scope-limited terms and the vendor will not penalize a phased rollout.\n\n2. Use the tool to sort, not to cut, at the two rural hospitals. Recruiters would see all applicants who meet minimum licensure, ordered by the ranking. This is viable only if recruiter capacity can absorb the larger pool, which the scenario does not say.\n\n3. A parallel audit before the vote. Recruiters would review a sample of applicants the tool rejected, and the team would compare pass rates for community college applicants with similar credentials. The tool learned from managers' past decisions, so the gap may reflect past preferences. This is viable if the vendor will release rankings and the data identify credentials, and it would show whether the gap persists among comparable applicants. That comparison is missing from the case.\n\n4. Look for other time-to-fill bottlenecks, such as scheduling, approvals and offers, or find a peer system that has solved the same problem. This is viable if the 41 days were spent partly after screening. The scenario gives no breakdown.\n\nOne question to test whether the option set is wide enough: if the tool were unavailable or legal advised against it in January, what would Dana do to meet the time-to-hire goal and fill the rural nursing posts, and does the pilot data show that extension beats that plan?\n\nSources cited in this analysis:\n  - A Behavioral Model of Rational Choice, pp. 99, 104-105, 110-111, 114 [simon-1955-bounded-rationality]\n  - Decisive: How to Make Better Choices in Life and Work [heath-2013-decisive-widen-options]\n  - Nicomachean Ethics, Book III, Chapter 3 [aristotle-ne-iii3-deliberation-about-means]\n\nOffered to the model but not cited:\n  - Benjamin Franklin to Joseph Priestley, 19 September 1772, second paragraph [franklin-1772-prudential-algebra]\n  - Benjamin Franklin to Joseph Priestley, 19 September 1772, second paragraph [franklin-1772-reasons-not-present]"
+  },
+  {
+   "number": 4,
+   "title": "Stakeholders",
+   "body": "Groups the scenario names\n\nApplicants are the most exposed group. Those who listed a community college passed the screen at 18%, against 37% for four-year graduates. Applicants gain a faster process if they pass, but the screen may close the door on them before any person reads their file.\n\nRecruiters gain better shortlists, by their own account. Dana Whitfield carries the decision and the accountability. The CEO wants a shorter time to hire. The legal team is exposed if the gap creates liability, and it says it needs more time. The vendor gains a contract extension and keeps its model undisclosed. The two rural hospitals have nursing vacancies open for months, and most of their nursing applicants trained at community colleges.\n\nGroups I am inferring (the scenario does not mention them)\n\nPatients and communities in the rural counties are an inference. If vacancies persist, they bear the cost in access to care. Current nurses and technicians at those hospitals are another inference. They may absorb the workload of unfilled posts. Lantern's hiring managers, whose past decisions trained the model, are named only indirectly. Their habits may now be built into the ranking, though the scenario does not say how.\n\nWhose interests drive the decision, and whose are absent\n\nThe reasoning as described rests on speed (the CEO's goal), recruiter satisfaction, and vendor assurances. Applicants are absent. So are the rural hospitals' particular needs. The pilot's speed gain is a network-wide figure, and the scenario gives no data on whether it held at the rural sites, or on whether screened-out community college applicants were actually less qualified. Both figures are missing. This suggests the tool may be fastest where the need is least and most restrictive where the need is greatest.\n\nWho has no voice, and the most serious harm\n\nApplicants rejected by the screen have no voice. They likely do not know a model ranked them, and they cannot contest a process the vendor will not explain. Rural patients also have no seat. If the tool goes network-wide unchanged, the most serious harm is that qualified community college nurses are filtered out before a human sees them, and rural hospitals stay understaffed. The pass-rate gap would then be applied to all 1,400 roles a year. The vendor's secrecy means that \"accountable and transparent\" and \"fair with harmful bias managed\" cannot be checked, and these are listed among the characteristics of trustworthy AI [nist-ai-rmf-trustworthy-characteristics].\n\nConcrete steps before the November meeting\n\n1. Have recruiters review a sample of screened-out community college applicants, especially for the rural nursing posts, and break the pilot results down by hospital. This tests whether the gap reflects ability or reflects the managers' past preferences. It also brings the rural hospitals' leaders into the discussion.\n\n2. Make any extension conditional on defined human oversight, with named roles and documented review, and on a fairness-monitoring clause that states its metrics and who acts on them. NIST describes oversight processes as \"defined, assessed, and documented\" [nist-ai-rmf-human-oversight]. A phased rollout that excludes the rural hospitals until the review is done would also give legal the time it asked for.\n\nSources cited in this analysis:\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), MAP 3.5, p. 27; GOVERN 3.2, p. 23; Section 3, p. 12 [nist-ai-rmf-human-oversight]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), Section 3, p. 12 [nist-ai-rmf-trustworthy-characteristics]\n\nOffered to the model but not cited:\n  - Meditations, Book II, Section 1 [marcus-aurelius-meditations-2-1-cooperation]\n  - The Analects of Confucius, Book XII, II [analects-12-2-perfect-virtue]\n  - Utilitarianism, Chapter 2 (What Utilitarianism Is) [mill-utilitarianism-greatest-happiness]"
+  },
+  {
+   "number": 5,
+   "title": "Virtues and Character",
+   "body": "Virtues at stake\n\nJustice is central. Two groups of applicants pass at 18% and 37%, and Dana does not yet know why. Justice asks her to find out before the tool decides for 1,400 roles a year. Honesty asks her to call the evidence what it is: the speed gain is measured, while the fairness of the screen is unmeasured. Courage asks her to tell the CEO that a top goal does not settle this question. Temperance asks her to resist how appealing a 15-day improvement is. Prudence, in Adam Smith's sense, is not cold calculation. He describes it as combined with \"a sacred regard to the rules of justice\" [smith-tms-superior-prudence]. Smith's account is not about hiring, so this is an application by extension.\n\nJudging what she is told\n\nIn Steyl's reading of Aristotle, sunesis is the capacity to evaluate perceptively what others report, and it only judges [steyl-2020-sunesis-and-gnome]. Applied here, each report deserves a different weight. The recruiters' view that shortlists are better comes from people who see only who passed, so this suggests it cannot speak to who was screened out. The vendor's claim that school names are not used directly does not answer whether the tool uses proxies. Learning from Lantern managers' past decisions could also carry those decisions' patterns forward. That is an inference, not a finding. Trade-secret opacity plus a promised \"fairness monitoring\" clause is a promise, not evidence. The case gives no data on applicant qualifications, so whether the gap reflects skill differences is unknown. The CEO's priority is legitimate but is pressure, not information.\n\nRule versus exception\n\nThe general rule here is speed first. Steyl, following Aristotle, names gnome as the capacity to see when a rule should admit an exception, tied to the equitable [steyl-2020-sunesis-and-gnome]. The rural hospitals look like such a case. Their nursing applicants mostly trained at community colleges, and positions there have been open for months. This suggests a tool that passes community college graduates at half the rate could deepen the very vacancies speed is meant to cure. An equitable response might be a staged rollout that excludes those roles until the legal review and an independent look at the gap are finished. That is my suggestion, not something the sources prescribe.\n\nThe habit being formed\n\nTwo tests help. Could Dana will her maxim as a universal law [kant-groundwork-universal-law]? The maxim is to adopt a screen nobody can explain whenever it improves a headline metric. And would she accept being screened this way herself, given the Confucian counsel \"not to do to others as you would not wish done to yourself\" [analects-12-2-perfect-virtue]? If she extends the tool while legal review is pending, the habit becomes treating unanswered questions as permission and letting the measurable goal outrank the unmeasured one. Repeated, that hollows out the constancy the Analects praises: \"The superior man does not, even for the space of a single meal, act contrary to virtue.\" [analects-4-5-superior-man-constancy] Here too the application is by extension. The better habit is to ask for evidence before scaling, even when scaling is rewarded.\n\nSources cited in this analysis:\n  - Aristotelian Practical Wisdom in Business Ethics: Two Neglected Components, pp. 417, 420, 423 [steyl-2020-sunesis-and-gnome]\n  - Fundamental Principles of the Metaphysic of Morals, Second Section [kant-groundwork-universal-law]\n  - The Analects of Confucius, Book XII, II [analects-12-2-perfect-virtue]\n  - The Theory of Moral Sentiments, Part VI, Section I, paragraphs 14 and 15 [smith-tms-superior-prudence]\n  - The Analects of Confucius, Book IV (Li Jen), Verse 5 [analects-4-5-superior-man-constancy]"
+  },
+  {
+   "number": 6,
+   "title": "Moral and Wisdom Counsel",
+   "body": "Kantian ethics\n\nThis tradition asks whether the rule Dana would be adopting could be willed as a universal law, and whether she could will it for applicants who are screened out. Kant's imperative reads: \"Act only on that maxim whereby thou canst at the same time will that it should become a universal law.\" [kant-groundwork-universal-law] Applied here by extension, the maxim is to rank people with a method whose workings cannot be examined, on the strength of a vendor's promise of monitoring. This suggests an unexplained 18% versus 37% gap is hard to universalize. The case does not say whether the gap persists among equally qualified applicants, so that fact is missing.\nFor this decision: refuse to expand until the vendor's reasoning can be inspected, or independently audited, well enough to say why community college applicants fall behind.\n\nAristotelian equity\n\nAristotle holds that the equitable is \"a correction of legal justice\" because \"all law is universal but about some things it is not possible to make a universal statement which shall be correct.\" [aristotle-ne-v10-equity] Applied by extension, a uniform scoring rule is a universal statement, and the rural hospitals, where community college training is the norm, may be exactly the case it cannot fit. This suggests equity requires a human route for applicants the tool systematically underrates. The legal review asks what is permitted, while equity asks what is fair where the rule misfires.\nFor this decision: check pass rates and vacancies hospital by hospital, and keep a recruiter-review path for applicants the tool screens out in rural counties.\n\nBhagavad Gita\n\nThe Gita says: \"Let right deeds be thy motive, not the fruit which comes from them.\" [gita-ch2-action-without-attachment-to-fruits] The faster hiring, 41 days down to 26, and the CEO's priority are fruits. This does not call them worthless. It asks Dana to judge the action by its rightness and not by the reward pulling her toward it. A further line, \"the right act is less, far less, than the right-thinking mind\", suggests attention to her own motives matters as much as the decision. [gita-ch2-action-without-attachment-to-fruits]\nFor this decision: separate the question of whether the practice is right from the question of whether it meets the CEO's goal, and answer the first on its own.\n\nThe Confucian and Smith passages have little specific to add here beyond general encouragement toward constancy and prudence.\n\nAgreement and divergence\n\nAll three counsel against letting the speed gains settle the matter, and all point toward understanding the gap before expanding. They differ in emphasis. Kant looks to the rule and its justifiability, Aristotle to the individual cases a rule misses, and the Gita to the decision-maker's inner motive. Aristotle's equity could also support a middle path, with expansion plus human correction. Kant's test might ask for more, namely transparency before any expansion.\n\nStrongest consideration against\n\nThe tool may be passing on, at scale, a bias learned from past managers, and the people harmed cannot see or contest it. Nothing in the case says the screen is fair, and the vendor offers only a promise.\n\nStrongest consideration in favor\n\nLong vacancies at the rural hospitals harm patients and staff now, and recruiters report better shortlists. Delay has moral costs too. The point is a real one, though the rural hospitals are also where the gap may bite hardest.\n\nQuestion of conscience\n\nIf an applicant rejected by this tool asked why, could Dana give an honest answer that she would accept as fair if she were in that applicant's place?\n\nSources cited in this analysis:\n  - Fundamental Principles of the Metaphysic of Morals, Second Section [kant-groundwork-universal-law]\n  - The Song Celestial, or Bhagavad-Gita, Chapter II (Sankhya Yoga) [gita-ch2-action-without-attachment-to-fruits]\n  - Nicomachean Ethics, Book V, Chapter 10 [aristotle-ne-v10-equity]\n\nOffered to the model but not cited:\n  - The Theory of Moral Sentiments, Part VI, Section I, paragraphs 14 and 15 [smith-tms-superior-prudence]\n  - The Analects of Confucius, Book IV (Li Jen), Verse 5 [analects-4-5-superior-man-constancy]"
+  },
+  {
+   "number": 7,
+   "title": "Bias Audit",
+   "body": "1. Process checklist\n\nThe case does not state a recommendation. The lean toward extension is an inference from the CEO's priority and the pilot's headline results. The reviewer's checklist asks whether self-interest or attachment to a proposal is behind a recommendation [kahneman-lovallo-sibony-2011-bias-checklist]. Two such pressures are visible. The CEO has made time to hire the top staffing goal, so Dana's results may be judged on that number. The vendor also benefits from expansion and is the source of the reassurance about fairness monitoring. Neither fact shows bad faith, but both make a favorable reading more likely.\n\nThe 41-to-26-day drop looks like an anchor. It is vivid and easy to report, and it may frame the later evidence as something to explain away. An independent reviewer might well land elsewhere. The two rural hospitals have had nursing vacancies for months, and their applicants mostly trained at community colleges, the group passing at 18%. The case gives no time-to-fill figures for those hospitals, so the speed gain may not reach where the need is greatest.\n\n2. Heuristic check\n\nAvailability: the shorter fill time and the recruiters' comments are salient. The pass-rate gap is a single analyst's figure and is easier to overlook. Representativeness: the vendor's claim that the tool does not use school names directly may invite the judgment that it is therefore neutral. That is my inference; the vendor has not shown how the model works. The model learned from Lantern's managers' past decisions, so it may carry their patterns. People also tend to see AI systems as more objective than humans [nist-ai-rmf-human-cognitive-bias].\n\nRecruiters see only the top 30%, so they cannot notice who was screened out. Skitka's findings on missed events when an aid stays silent [skitka-1999-automation-bias] apply here by extension, and the setting is quite different.\n\n3. Principle-vs-outcome check\n\nThe case for extension rests mostly on outcomes: speed, and recruiter satisfaction with shortlists they did not choose from the full pool. Nothing in the case shows that the screen is sound on the information available now. The legal review is unfinished, and the vendor withholds how the model works. Deciding in November would mean the choice is justified by how it looks if it works. Franklin's observation that hard cases are difficult because the reasons for and against are not all present to the mind at once [franklin-1772-reasons-not-present] fits. The speed gains and the pass-rate gap sit in separate reports.\n\n4. Debiasing questions\n\nFirst, before extension, what would we see if qualified community-college applicants were being screened out, and have we checked that by hospital, especially the two rural ones? This addresses the anchor on days saved and the blind spot in recruiters' view.\n\nSecond, if legal review is incomplete in November, can extension be staged or reversed, and who without a stake in the time-to-hire goal will review it? This addresses the self-interest pressure and the outcome-driven justification.\n\nSources cited in this analysis:\n  - Before You Make That Big Decision... [kahneman-lovallo-sibony-2011-bias-checklist]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), Section 1.1, p. 4; Section 3.7, p. 18 [nist-ai-rmf-human-cognitive-bias]\n  - Does Automation Bias Decision-Making?, pp. 991-993, 998-999 [skitka-1999-automation-bias]\n  - Benjamin Franklin to Joseph Priestley, 19 September 1772, second paragraph [franklin-1772-reasons-not-present]\n\nOffered to the model but not cited:\n  - Judgment under Uncertainty: Heuristics and Biases, pp. 1124, 1128, 1131 [tversky-kahneman-1974-heuristics-and-biases]\n  - A Behavioral Model of Rational Choice, pp. 99, 104-105, 110-111, 114 [simon-1955-bounded-rationality]"
+  },
+  {
+   "number": 8,
+   "title": "AI and Analytics Audit",
+   "body": "The decision rests on four inputs: the ranking model's output, the time-to-fill drop, recruiters' view that shortlists are better, and the vendor's assurances. The scenario gives no data on the model's validity, reliability or transparency, and its fairness evidence is one raw comparison.\n\nWhat each could miss:\n\nTime to fill measures speed. The scenario gives nothing on quality of hire, retention, or who was screened out. The before-and-after comparison has no control group, and the scenario does not say whether season or hiring volume changed.\n\nRecruiters' judgment of shortlist quality is formed only from candidates the tool passed. They never see the 70% it filtered out, so a good-looking shortlist cannot show whether strong candidates were dropped. This suggests nobody is currently checking the tool against information it did not select.\n\nThe pass-rate gap, 18% versus 37%, is unadjusted. The scenario does not say whether the groups differ in licensure, experience or role. The gap may therefore be partly explained or fully unexplained; it cannot be read either way yet.\n\nThe vendor's claims are untested. Not using school names directly does not rule out proxies, and a model trained on past manager decisions can reproduce those managers' preferences. The model is undisclosed. \"Fairness monitoring\" is undefined, and the scenario names no metric, threshold or reviewer. Risks that are not well defined are difficult to measure [nist-ai-rmf-measurement-limits].\n\nWhich error is more likely: accepting too readily. The CEO has made faster hiring the top goal, and the pilot's headline number supports it. AI systems are often perceived as more objective than humans [nist-ai-rmf-human-cognitive-bias], and lay people follow algorithmic advice more than advice from people [logg-2019-algorithm-appreciation]. Applied here by extension, recruiters who receive only a shortlist may stop looking for what is missing, which resembles the omission errors seen with a reliable-but-imperfect aid [skitka-1999-automation-bias]. The speed gain may be real, and the gap may prove justified, so rejecting the tool outright would also be premature. The rural hospitals add stakes: their local applicant pool is mostly community college trained, and they have had open nursing positions for months, so a tool that disadvantages that group could worsen their shortage while the network-wide average improves.\n\nChecks before November:\n\n1. Have recruiters blind-review a random sample of rejected applicants, oversampling community college graduates, and compare them with the shortlisted ones. Then recompute pass rates among applicants with comparable licensure and experience.\n\n2. Break the pilot results out by hospital, including time to fill and early retention for the rural sites. Require the vendor to state in writing which fairness metrics it monitors, at what thresholds, and who reviews them. Define who can override the tool [nist-ai-rmf-human-oversight].\n\nThis analysis is itself an AI output built only from the scenario text, so check its inferences against your own data and your legal team's findings.\n\nSources cited in this analysis:\n  - Does Automation Bias Decision-Making?, pp. 991-993, 998-999 [skitka-1999-automation-bias]\n  - Algorithm Appreciation: People Prefer Algorithmic to Human Judgment, pp. 90, 97 [logg-2019-algorithm-appreciation]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), MAP 3.5, p. 27; GOVERN 3.2, p. 23; Section 3, p. 12 [nist-ai-rmf-human-oversight]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), Section 1.1, p. 4; Section 3.7, p. 18 [nist-ai-rmf-human-cognitive-bias]\n  - Artificial Intelligence Risk Management Framework (AI RMF 1.0), Section 1.2.1, p. 5; Section 1.2.2, p. 7 [nist-ai-rmf-measurement-limits]\n\nOffered to the model but not cited:\n  - Correctness is not Faithfulness in RAG Attributions, Abstract; Sections 1, 3.2, 4.1, 5 [wallat-2024-citation-faithfulness]\n  - Reflection Machines: Increasing Meaningful Human Control over Decision Support Systems, Sections: The design space of RMs; Case description; Evaluation; Discussion and conclusion (note 4) [cornelissen-2022-reflection-machines]"
+  },
+  {
+   "number": 9,
+   "title": "Tensions and Tradeoffs",
+   "body": "Where the analyses agree\n\nThe evidence, bias audit, analytics and stakeholder analyses all note that recruiters see only the top 30%, so their praise for the shortlists cannot show whether strong applicants were screened out. The evidence, analytics and bias analyses agree that the drop from 41 to 26 days is a before-and-after comparison with no control group, and that it is vivid enough to anchor judgment. The evidence, alternatives, stakeholder and analytics analyses all observe that the case gives no results for the two rural hospitals. The virtues, moral counsel and stakeholder analyses agree that the CEO's speed goal should not settle whether the screen is fair. The evidence and analytics analyses both treat the vendor's statements and the \"fairness monitoring\" clause as promises, not evidence.\n\nReal tensions\n\nThe moral counsel's Kantian reading asks Dana to refuse expansion until the model can be inspected or audited, while its Aristotelian reading allows expansion with a human correction route. These differ on whether transparency must come first.\n\nThe moral counsel's strongest case for acting is that rural vacancies harm patients and staff now. The stakeholder, virtues and analytics analyses say the same rural setting is where the 18% pass rate may do the most damage. The same fact supports both sides, and the case does not say which is right.\n\nThe alternatives analysis suggests the search for options stopped once the tool met the CEO's goal. The analytics analysis cautions that rejecting the tool outright would also be premature, since the speed gain may be real and the gap may prove justified.\n\nThe virtues and alternatives analyses suggest excluding the rural hospitals or sorting instead of cutting. The first would deny those sites any benefit the tool might bring, and the second depends on recruiter capacity the case does not describe. This is my inference from combining the two.\n\nMain courses of action\n\nExtend to all 1,400 roles now. This gains the speed the CEO wants and the recruiters' favorable view. It gives up the chance to examine the gap before it applies to every role. It also pre-empts the legal review and may deepen rural shortages. The evidence analysis rates confidence in the premise as low.\n\nHold at the pilot roles until legal and an audit finish. This gains time, reversibility and a proper test. It gives up wider speed gains and leaves open how rural vacancies get filled in the meantime.\n\nStaged, conditional extension. Dana would extend only where checks are done, review samples of screened-out applicants, break results out by hospital, and keep a recruiter route for rural applicants. This gains evidence and fairness safeguards while keeping some momentum. It gives up some speed and depends on vendor cooperation and recruiter capacity, neither of which the case confirms.\n\nWhat remains uncertain\n\nThe case does not show whether results from nurse and technician roles carry over to other roles, whether the managers' past preferences were ever validated, or what the legal review will find. The single unknown that matters most is whether the 18% versus 37% gap persists among applicants with comparable qualifications. If it does not, the main objection weakens and extension looks far safer. If it does, speed is being bought with unfair screening. That judgment is my own, and the audit and hospital-level checks the analyses propose are the way to resolve it. [nist-ai-rmf-measurement-limits]\n\nSources cited in this analysis:\n  (none)\n\nOffered to the model but not cited:\n  - Ethics (Spinoza), Part II, Proposition XL, Note (Scholium) II [spinoza-e2p40s2-three-kinds-of-knowledge]"
+  },
+  {
+   "number": 10,
+   "title": "Advisory Lean (advice, not a decision)",
+   "body": "The following is advice offered for the human decision-maker's consideration. It is not a decision, and the advisor is not accountable for what is ultimately decided -- the decision-maker is.\n\nLean: The advisor leans toward not extending the tool to all 1,400 roles at the November meeting. Keep it at the nurse and technician roles while an independent check and the legal review proceed, and treat staged extension as something to earn once specific conditions are met.\n\nConfidence: Moderate - the case gives no rural results, no pre-pilot baseline for community college applicants, and no legal finding, but the cost of a wrong extension is larger and harder to undo than the cost of a short wait.\n\nWhat would change this lean:\n1. A matched-period comparison showing that human screeners passed community college applicants at about the rate the tool does, with no drop in quality of hire. The gap would then predate the tool, and holding back would give up speed for little fairness gain.\n2. An independent audit, or human review of a sample of screened-out applicants, showing that comparably qualified community college applicants are not being filtered out.\n3. Contract terms showing that the \"fairness monitoring\" clause has defined metrics and the power to pause use, along with confirmation that recruiters have capacity for a bypass route.\n\nEffect of the dissenting case: Revised - the reasoned synthesis favored a staged, conditional extension. The dissenting case persuaded me that the safeguards that path relies on are not shown to exist, so the recommended course now starts from a hold at the pilot roles.\n\nReasoning: The facts the case states are narrow. Time to fill fell from 41 to 26 days, recruiters like the shortlists, and pass rates were 18% for community college applicants versus 37% for four-year applicants. The vendor will not explain the model. The synthesis and the dissent both note that the speed figure has no control group and that recruiters see only the top 30%. My inference is that neither fact shows the tool picks better people, so the benefit side is thinner than the CEO's priority makes it feel.\n\nThe dissent's second point carries the most weight with me. If the model learned from past manager decisions, a comparison of applicants by qualifications could be built from features that carry the same preference. A reassuring result would then be weak evidence. That is why I favor an independent audit, or human review of screened-out applicants, over an internal adjustment. Spinoza's point that the highest virtue is to understand things by the third kind of knowledge is a reminder to seek understanding of how the tool works rather than rely on reports about it. [spinoza-e5p25-third-kind-highest-virtue]\n\nI do not accept the dissent entirely. The rural hospitals cut both ways. Months-long nursing vacancies are a real harm now, and the case gives no rural data showing the tool worsens them. Practical wisdom, as Aristotle frames it, is \"a reasoned and true state of capacity to act with regard to human goods\", which here means weighing patients waiting for care against applicants who may be unfairly screened out. [aristotle-ne-vi5-phronesis-definition] My inference is that Dana can respect both by keeping the pilot running, asking for results broken out by hospital, and having recruiters review screened-out rural nursing applicants if capacity allows.\n\nThe deciding consideration is which error is cheaper to correct. A delay costs weeks of speed the CEO wants. An extension that proves flawed would apply an unexamined model to every applicant before legal has finished, and Dana would have to defend that decision. The advisor leans toward bringing the CEO a dated plan with named conditions for extension, rather than a bare refusal.\n\nSources cited in this analysis:\n  - Ethics (Spinoza), Part V, Prop. XXV [spinoza-e5p25-third-kind-highest-virtue]\n  - Nicomachean Ethics, Book VI, Chapter 5 [aristotle-ne-vi5-phronesis-definition]"
+  },
+  {
+   "number": 11,
+   "title": "Strongest Dissenting Case",
+   "body": "The reasoned synthesis leans toward a staged, conditional extension and treats the 18% versus 37% gap as something an audit can resolve. The dissenting case is that this path is weaker than it looks, and that the safer reading of the evidence is to stop at the pilot roles until the model can be inspected.\n\nFirst, the synthesis says the speed gain \"may be real\" and so rejecting the tool outright would be premature. Apply a falsification test. The drop from 41 to 26 days is the result one would expect from any tool that cuts the number of applicants humans read, whether or not it picks better people. Evidence one would have seen anyway is not a risky prediction, so it corroborates little. [popper-1963-risky-predictions] The recruiters' view that shortlists are better has the same weakness, because they see only the top 30%. The synthesis grants both points but still counts the speed gain as a real benefit in the balance. That is my inference about how it weighs them.\n\nSecond, the synthesis names one decisive unknown: whether the gap persists among applicants with comparable qualifications. The test can be explained away. The vendor says the model learned from Lantern managers' past decisions. If those decisions favored four-year graduates, the model would reproduce that preference and could do so through proxies other than school names. Any qualification control built from features the model already uses would then report that the gap is explained. A result that cannot come out against the tool is not a test. If a favorable finding is then used to rescue the tool, that is the ad hoc move Popper warns about. [popper-1963-ad-hoc-rescue] The case also says the vendor will not share how the model works, so Lantern cannot check what the control is controlling for.\n\nThird, the staged path depends on safeguards the case does not show exist. These are vendor cooperation, recruiter capacity for a rural bypass route, and the \"fairness monitoring\" clause, whose scope and consequences the case does not describe. A recruiter route for community college applicants would also bring back the manual work the tool was bought to remove. My inference is that the staged option may deliver less speed than the CEO wants and less protection than legal needs.\n\nFourth, the synthesis treats the rural hospitals as the place where the gap may do the most damage. That is plausible but it is an inference, because the case gives no rural results. The opposite reading also fits: the months-long nursing vacancies show the status quo is failing patients now, and the pilot figures give no baseline for how human screeners treated community college applicants. If humans had passed them at similar rates, the tool would not have created the gap, and holding it back would give up speed for no fairness gain. The dissent does not rely on this, but the synthesis should not treat the rural point as one-sided.\n\nThe remaining question for Dana is which error is cheaper to correct. Extending to 1,400 roles multiplies the number of applicants screened by an unexamined model before legal has finished its review.\n\nCHALLENGED CLAIMS:\n- The speed gain from 41 to 26 days may be real and counts in favor of extension | wrong if: the drop reflects a different season, role mix or applicant volume, or fewer applicants read, with no better hires | would settle it: time-to-fill and quality-of-hire for matched roles and periods, including pre-pilot human screening\n- The key unknown is whether the gap persists among comparable applicants | wrong if: the qualification measures used to compare applicants are themselves shaped by the managers' past decisions the model learned from | would settle it: an independent audit of the model, or outcomes for screened-out applicants who were reviewed by humans anyway\n- Staged, conditional extension keeps momentum while adding safeguards | wrong if: the vendor will not cooperate, recruiters lack capacity for a bypass route, or \"fairness monitoring\" has no power to halt use | would settle it: the contract terms, a recruiter capacity assessment, and the monitoring clause's metrics and consequences\n- The rural hospitals are where the 18% pass rate may do the most damage | wrong if: the shortlist is a fixed top 30% of each pool, so rural shortlists stay full and the vacancies come from applicant scarcity | would settle it: pass rates, shortlist composition and hire rates broken out by hospital, compared with the pre-pilot baseline\n\nSources cited in this analysis:\n  - Science: Conjectures and Refutations, Chapter 1, Section I, numbered conclusions (1), (2) and (6) [popper-1963-risky-predictions]\n  - Science: Conjectures and Refutations, Chapter 1, Section I, numbered conclusion (7) [popper-1963-ad-hoc-rescue]\n\nOffered to the model but not cited:\n  - Science: Conjectures and Refutations, Chapter 1, Section I, numbered conclusions (3) to (5) and the summary sentence after (7) [popper-1963-falsifiability-criterion]"
+  },
+  {
+   "number": 12,
+   "title": "Questions Before Acting",
+   "body": "Questions raised by the analyses above:\n  - Among applicants who meet the posted job requirements (licensure, experience), what are the pass rates by school type, and do hires from each group differ in performance, retention or quality-of-care outcomes? (from: Evidence and Uncertainty)\n  - If a random sample of screened-out applicants were sent to recruiters, how many would be shortlisted, and does that support the claim that the tool's shortlists are better? (from: Evidence and Uncertainty)\n  - If the tool were unavailable or legal advised against it in January, what would Dana do to meet the time-to-hire goal and fill the rural nursing posts, and does the pilot data show that extension beats that plan? (from: Alternatives)\n  - How much of the 41 days was spent after screening (scheduling, approvals, offers), and would fixing those steps cut time to fill without the pass-rate gap? (from: Alternatives)\n  - Did the pilot's time-to-fill and early-retention results hold at the two rural hospitals, and what were their pass rates and shortlist composition compared with the pre-pilot baseline? (from: AI and Analytics Audit)\n  - Did season, hiring volume or role mix change during the six-month pilot, and how did human screeners treat community college applicants before the tool, so that Lantern knows whether the tool created the gap? (from: Bias Audit)\n  - Do the qualification measures used to compare applicants depend on features the model already uses or on managers' past decisions, so that a \"gap explained\" result could not have come out against the tool? (from: Strongest Dissenting Case)\n  - Do the contract terms, the vendor's willingness to release rankings, recruiter capacity for a bypass route, and the metrics and halt authority of the \"fairness monitoring\" clause support a staged extension in practice? (from: Strongest Dissenting Case)\n\nStanding questions this advisor always raises before a decision is acted on:\n  - What would change your mind, and have you checked whether that evidence exists?\n  - Have you read the sources listed under each section, not only the advisor's summary of them?\nIntegrity checks:\n  - AI and Analytics Audit: figures not found in the case or its sources (check whether they are the advisor's own calculations): 70%"
+  },
+  {
+   "number": 13,
+   "title": "Human Decision Record",
+   "body": "[To be completed by the human decision-maker -- not generated by the advisor.]\n  Decision actually made:\n  Decision-maker (name/role):\n  Date decided:\n  Rationale, including any departure from the Advisory Lean above:\n"
+  },
+  {
+   "number": 14,
+   "title": "Reflection Record",
+   "body": "Reflection plan prepared in advance by the advisor (the decision has not been made yet):\n\n1. What to record now\n\nWrite these down with today's date, before the November meeting.\n\nWhich goal is driving you? Time to fill, shortlist quality, legal exposure and the open rural nursing posts can pull in different directions. Rank them, and note whether the CEO's staffing priority is shaping how you read the 18% versus 37% pass rates.\n\nWhat do you think explains that gap? The vendor says the model learned from Lantern managers' past decisions. This suggests it could reproduce their patterns, but that is an inference. State your belief and how confident you are.\n\nWhat result would make you pause or reverse? A promise of \"fairness monitoring\" that no result could contradict cannot be tested, and Popper treats that kind of irrefutability as a weakness [popper-1963-falsifiability-criterion]. Applied here by extension, set your own numeric limits now. The case gives none, so they are yours to define.\n\nWhat do you expect at the two rural hospitals? The case gives no pass rates for them, so record what you expect and flag that as unknown.\n\n2. Signals to watch\n\nWithin about 30 days: pass rates by school type, hospital and role family, and whether the legal review has concluded.\n\nWithin about 90 days: time to fill and open nursing posts at the rural hospitals, compared with the pilot's 41 and 26 days. Also look at what a sample of below-cutoff applicants would have looked like to a human recruiter. The case does not say whether anyone checks this today.\n\nWithin 6 to 12 months: retention and performance of hires, and whether the vendor has shared anything about how the model works. The case gives no baseline for these, so decide now how you will get one.\n\n3. Single-loop questions\n\nDid the checks you committed to happen on schedule, and did anyone act when a limit was crossed?\n\nDid recruiters form their own view of candidates before seeing the ranking? Cognitive forcing helped reduce over-reliance in one online experiment, though on meal images and with uneven benefit across people [bucinca-2021-cognitive-forcing]. Applied by extension, ask whether that idea fits recruiting.\n\nWas the legal review finished before the rollout widened, or did the timeline outrun it?\n\nWere the rural vacancies actually filled, and by whom?\n\n4. Double-loop questions\n\nArgyris and Schon describe revisiting the underlying assumptions, not just correcting the action, and note that this is uncomfortable [argyris-schon-1978-double-loop-learning]. Consider these:\n\nIs shorter time to fill the right measure of good hiring, or did it become the goal because it was easy to count?\n\nIs a model trained on past managers' decisions a fair standard of a good candidate, or does it inherit their preferences?\n\nWhy were you willing to accept an opaque tool? What would you have required if the vendor had not cited trade secrets?\n\nRecruiters say shortlists are better. Better by what yardstick, and who chose it?\n\nWho in the organization would have found it hard to raise these concerns, and what would have made it easier?\n\nSources cited in this plan:\n  - Organizational Learning: A Theory of Action Perspective [argyris-schon-1978-double-loop-learning]\n  - To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making, Abstract; Sections 2.2, 3.1, 3.2.2, 4.1, 4.2, 5 [bucinca-2021-cognitive-forcing]\n  - Science: Conjectures and Refutations, Chapter 1, Section I, numbered conclusions (3) to (5) and the summary sentence after (7) [popper-1963-falsifiability-criterion]\n\n[To be completed by the decision-maker after the decision plays out -- not generated by the advisor.]\n  Outcome observed:\n  Did this outcome match what was expected at the time? If not, how?\n  Single-loop correction (what would you do differently next time, given the same assumptions)?\n  Double-loop question (should any of the underlying assumptions themselves be revisited)?\n"
+  }
+ ],
+ "dimensions": {
+  "evidence": {
+   "cited_source_ids": [
+    "tversky-kahneman-1974-heuristics-and-biases",
+    "popper-1963-risky-predictions",
+    "nist-ai-rmf-measurement-limits"
+   ],
+   "offered_source_ids": [
+    "tversky-kahneman-1974-heuristics-and-biases",
+    "popper-1963-risky-predictions",
+    "wallat-2024-citation-faithfulness",
+    "nist-ai-rmf-human-oversight",
+    "nist-ai-rmf-measurement-limits",
+    "simon-1955-bounded-rationality"
+   ],
+   "flags": [],
+   "confidence_note": "Grounded in behavioral-science literature on evidence evaluation and heuristic bias; this dimension does not independently verify any factual claims made within the scenario itself."
+  },
+  "alternatives": {
+   "cited_source_ids": [
+    "simon-1955-bounded-rationality",
+    "heath-2013-decisive-widen-options",
+    "aristotle-ne-iii3-deliberation-about-means"
+   ],
+   "offered_source_ids": [
+    "simon-1955-bounded-rationality",
+    "heath-2013-decisive-widen-options",
+    "franklin-1772-prudential-algebra",
+    "franklin-1772-reasons-not-present",
+    "aristotle-ne-iii3-deliberation-about-means"
+   ],
+   "flags": [],
+   "confidence_note": "Proposed alternatives are prompts for the decision-maker, generated from the scenario text alone; their feasibility has not been checked against facts outside the scenario."
+  },
+  "stakeholders": {
+   "cited_source_ids": [
+    "nist-ai-rmf-human-oversight",
+    "nist-ai-rmf-trustworthy-characteristics"
+   ],
+   "offered_source_ids": [
+    "marcus-aurelius-meditations-2-1-cooperation",
+    "nist-ai-rmf-human-oversight",
+    "nist-ai-rmf-trustworthy-characteristics",
+    "analects-12-2-perfect-virtue",
+    "mill-utilitarianism-greatest-happiness"
+   ],
+   "flags": [],
+   "confidence_note": "Stakeholder interests are inferred from the scenario text; no stakeholder was consulted. The sources offered (Stoic, Confucian, Kantian, utilitarian and NIST) frame whose interests count; they do not supply facts about any group."
+  },
+  "virtues_character": {
+   "cited_source_ids": [
+    "steyl-2020-sunesis-and-gnome",
+    "kant-groundwork-universal-law",
+    "analects-12-2-perfect-virtue",
+    "smith-tms-superior-prudence",
+    "analects-4-5-superior-man-constancy"
+   ],
+   "offered_source_ids": [
+    "steyl-2020-sunesis-and-gnome",
+    "kant-groundwork-universal-law",
+    "analects-12-2-perfect-virtue",
+    "smith-tms-superior-prudence",
+    "analects-4-5-superior-man-constancy"
+   ],
+   "flags": [],
+   "confidence_note": "Interpretive: applies classical accounts of character to a modern case. Quotations come only from the listed sources; the application to this scenario is the advisor's own reading."
+  },
+  "moral_wisdom_counsel": {
+   "cited_source_ids": [
+    "kant-groundwork-universal-law",
+    "gita-ch2-action-without-attachment-to-fruits",
+    "aristotle-ne-v10-equity"
+   ],
+   "offered_source_ids": [
+    "kant-groundwork-universal-law",
+    "gita-ch2-action-without-attachment-to-fruits",
+    "smith-tms-superior-prudence",
+    "analects-4-5-superior-man-constancy",
+    "aristotle-ne-v10-equity"
+   ],
+   "flags": [],
+   "confidence_note": "Counsel is drawn only from the traditions currently in the knowledge base, which is small; absence of a tradition here reflects that limit, not a judgment about the tradition."
+  },
+  "bias_audit": {
+   "cited_source_ids": [
+    "kahneman-lovallo-sibony-2011-bias-checklist",
+    "nist-ai-rmf-human-cognitive-bias",
+    "skitka-1999-automation-bias",
+    "franklin-1772-reasons-not-present"
+   ],
+   "offered_source_ids": [
+    "kahneman-lovallo-sibony-2011-bias-checklist",
+    "tversky-kahneman-1974-heuristics-and-biases",
+    "nist-ai-rmf-human-cognitive-bias",
+    "skitka-1999-automation-bias",
+    "simon-1955-bounded-rationality",
+    "franklin-1772-reasons-not-present"
+   ],
+   "flags": [],
+   "confidence_note": "Grounded in the Kahneman/Lovallo/Sibony checklist and Tversky & Kahneman's heuristics research, with classical material on principle versus outcome; this dimension audits the reasoning process, not the underlying facts."
+  },
+  "ai_analytics_audit": {
+   "cited_source_ids": [
+    "skitka-1999-automation-bias",
+    "logg-2019-algorithm-appreciation",
+    "nist-ai-rmf-human-oversight",
+    "nist-ai-rmf-human-cognitive-bias",
+    "nist-ai-rmf-measurement-limits"
+   ],
+   "offered_source_ids": [
+    "skitka-1999-automation-bias",
+    "logg-2019-algorithm-appreciation",
+    "nist-ai-rmf-human-oversight",
+    "wallat-2024-citation-faithfulness",
+    "nist-ai-rmf-human-cognitive-bias",
+    "nist-ai-rmf-measurement-limits",
+    "cornelissen-2022-reflection-machines"
+   ],
+   "flags": [],
+   "confidence_note": "Audits only the analytic inputs described in the scenario; it cannot inspect the underlying data or model. The research findings it draws on were checked against the papers; the NIST framework was written for organizations and is applied here to a single decision."
+  },
+  "reflection_learning": {
+   "cited_source_ids": [
+    "argyris-schon-1978-double-loop-learning",
+    "bucinca-2021-cognitive-forcing",
+    "popper-1963-falsifiability-criterion"
+   ],
+   "offered_source_ids": [
+    "argyris-schon-1978-double-loop-learning",
+    "cornelissen-2022-reflection-machines",
+    "franklin-1772-prudential-algebra",
+    "bucinca-2021-cognitive-forcing",
+    "spinoza-e5p25-third-kind-highest-virtue",
+    "popper-1963-falsifiability-criterion"
+   ],
+   "flags": [],
+   "confidence_note": "A plan for later reflection, not a reflection. The pairing of double-loop learning with AI-generated questions is this project's own synthesis."
+  }
+ },
+ "gateway": {
+  "gate1_first_kind_recognition": {
+   "cited_source_ids": [
+    "spinoza-e2p40s2-three-kinds-of-knowledge"
+   ],
+   "offered_source_ids": [
+    "spinoza-e2p40s2-three-kinds-of-knowledge"
+   ],
+   "flags": [],
+   "challenged_claims": [],
+   "metadata": {}
+  },
+  "gate2_second_kind_grounding": {
+   "cited_source_ids": [],
+   "offered_source_ids": [
+    "spinoza-e2p40s2-three-kinds-of-knowledge"
+   ],
+   "flags": [],
+   "challenged_claims": [],
+   "metadata": {}
+  },
+  "gate3_popperian_challenge": {
+   "cited_source_ids": [
+    "popper-1963-risky-predictions",
+    "popper-1963-ad-hoc-rescue"
+   ],
+   "offered_source_ids": [
+    "popper-1963-falsifiability-criterion",
+    "popper-1963-risky-predictions",
+    "popper-1963-ad-hoc-rescue"
+   ],
+   "flags": [],
+   "challenged_claims": [
+    {
+     "claim": "The speed gain from 41 to 26 days may be real and counts in favor of extension",
+     "wrong_if": "the drop reflects a different season, role mix or applicant volume, or fewer applicants read, with no better hires",
+     "would_settle_it": "time-to-fill and quality-of-hire for matched roles and periods, including pre-pilot human screening"
+    },
+    {
+     "claim": "The key unknown is whether the gap persists among comparable applicants",
+     "wrong_if": "the qualification measures used to compare applicants are themselves shaped by the managers' past decisions the model learned from",
+     "would_settle_it": "an independent audit of the model, or outcomes for screened-out applicants who were reviewed by humans anyway"
+    },
+    {
+     "claim": "Staged, conditional extension keeps momentum while adding safeguards",
+     "wrong_if": "the vendor will not cooperate, recruiters lack capacity for a bypass route, or \"fairness monitoring\" has no power to halt use",
+     "would_settle_it": "the contract terms, a recruiter capacity assessment, and the monitoring clause's metrics and consequences"
+    },
+    {
+     "claim": "The rural hospitals are where the 18% pass rate may do the most damage",
+     "wrong_if": "the shortlist is a fixed top 30% of each pool, so rural shortlists stay full and the vacancies come from applicant scarcity",
+     "would_settle_it": "pass rates, shortlist composition and hire rates broken out by hospital, compared with the pre-pilot baseline"
+    }
+   ],
+   "metadata": {}
+  },
+  "gate4_third_kind_judgment": {
+   "cited_source_ids": [
+    "spinoza-e5p25-third-kind-highest-virtue",
+    "aristotle-ne-vi5-phronesis-definition"
+   ],
+   "offered_source_ids": [
+    "spinoza-e5p25-third-kind-highest-virtue",
+    "aristotle-ne-vi5-phronesis-definition"
+   ],
+   "flags": [],
+   "challenged_claims": [],
+   "metadata": {
+    "confidence": "moderate",
+    "dissent_effect": "Revised - the reasoned synthesis favored a staged, conditional extension. The dissenting case persuaded me that the safeguards that path relies on are not shown to exist, so the recommended course now",
+    "dissent_effect_level": "revised",
+    "dissent_changed_lean": "yes"
+   }
+  }
+ },
+ "questions_before_acting": {
+  "questions": [
+   {
+    "source": "Evidence and Uncertainty",
+    "question": "Among applicants who meet the posted job requirements (licensure, experience), what are the pass rates by school type, and do hires from each group differ in performance, retention or quality-of-care outcomes?"
+   },
+   {
+    "source": "Evidence and Uncertainty",
+    "question": "If a random sample of screened-out applicants were sent to recruiters, how many would be shortlisted, and does that support the claim that the tool's shortlists are better?"
+   },
+   {
+    "source": "Alternatives",
+    "question": "If the tool were unavailable or legal advised against it in January, what would Dana do to meet the time-to-hire goal and fill the rural nursing posts, and does the pilot data show that extension beats that plan?"
+   },
+   {
+    "source": "Alternatives",
+    "question": "How much of the 41 days was spent after screening (scheduling, approvals, offers), and would fixing those steps cut time to fill without the pass-rate gap?"
+   },
+   {
+    "source": "AI and Analytics Audit",
+    "question": "Did the pilot's time-to-fill and early-retention results hold at the two rural hospitals, and what were their pass rates and shortlist composition compared with the pre-pilot baseline?"
+   },
+   {
+    "source": "Bias Audit",
+    "question": "Did season, hiring volume or role mix change during the six-month pilot, and how did human screeners treat community college applicants before the tool, so that Lantern knows whether the tool created the gap?"
+   },
+   {
+    "source": "Strongest Dissenting Case",
+    "question": "Do the qualification measures used to compare applicants depend on features the model already uses or on managers' past decisions, so that a \"gap explained\" result could not have come out against the tool?"
+   },
+   {
+    "source": "Strongest Dissenting Case",
+    "question": "Do the contract terms, the vendor's willingness to release rankings, recruiter capacity for a bypass route, and the metrics and halt authority of the \"fairness monitoring\" clause support a staged extension in practice?"
+   }
+  ],
+  "flags": []
+ },
+ "integrity": {
+  "ai_analytics_audit": {
+   "unmatched_quotes": [],
+   "unmatched_figures": [
+    "70%"
+   ],
+   "unknown_ids": [],
+   "directive_phrases": []
+  }
+ },
+ "prior_view": null,
+ "dimension_errors": {},
+ "human_decision": null
+}

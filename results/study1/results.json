@@ -1,0 +1,497 @@
+{
+  "profiles": "verified only",
+  "cases_excluded_as_draft": [],
+  "primary_explicit_recall_macro": {
+    "n_cases": 24,
+    "mean_A": 0.608120453042328,
+    "mean_B": 0.6082175925925926,
+    "mean_diff_B_minus_A": 9.713955026458461e-05,
+    "B_better": 10,
+    "A_better": 14,
+    "ties": 0,
+    "wilcoxon_p": 0.9772052367637482,
+    "paired_t_p": 0.9973818044157315,
+    "cohens_dz": 0.0006771366851514732,
+    "bootstrap_95ci": [
+      -0.05562324322089944,
+      0.057669684193121684
+    ]
+  },
+  "pjas_core": {
+    "n_cases": 24,
+    "mean_A": 0.8027182645672228,
+    "mean_B": 0.7350143298059965,
+    "mean_diff_B_minus_A": -0.06770393476122641,
+    "B_better": 4,
+    "A_better": 20,
+    "ties": 0,
+    "wilcoxon_p": 0.0003223419189453125,
+    "paired_t_p": 0.0006133767351121071,
+    "cohens_dz": -0.809382417883477,
+    "bootstrap_95ci": [
+      -0.09870791679385427,
+      -0.03357195587013296
+    ]
+  },
+  "precision_mean": {
+    "A": 0.992742673992674,
+    "B": 0.8989087301587301,
+    "C": 0.8968253968253969
+  },
+  "uncertainty_mean": {
+    "A": 0.71875,
+    "B": 0.984375,
+    "C": 1.0
+  },
+  "source_fidelity_mean_B": 0.8816164808466934,
+  "pjas_full_mean_B": 0.7716648675661707,
+  "decision_agreement": {
+    "A": {
+      "agrees": 19,
+      "partly": 3,
+      "unclear": 1,
+      "differs": 1
+    },
+    "B": {
+      "partly": 16,
+      "agrees": 5,
+      "differs": 3
+    },
+    "C": {
+      "agrees": 16,
+      "partly": 7,
+      "differs": 1
+    }
+  },
+  "functionality": {
+    "successful_processing": 1.0,
+    "eight_dimension_completion": 1.0,
+    "traceable_source_support": 0.9010416666666666,
+    "authority_separation": 1.0,
+    "fabricated_quotation_candidates": 169,
+    "n_memos": 24
+  },
+  "all_issues": {
+    "n_cases": 24,
+    "mean_A": 0.6116003787878788,
+    "mean_B": 0.601194234006734,
+    "mean_diff_B_minus_A": -0.010406144781144785,
+    "B_better": 10,
+    "A_better": 13,
+    "ties": 1,
+    "wilcoxon_p": 0.6701570369813585,
+    "paired_t_p": 0.7418331421893457,
+    "cohens_dz": -0.0680603498886258,
+    "bootstrap_95ci": [
+      -0.06977325336700334,
+      0.05026357323232323
+    ]
+  },
+  "core_issues": {
+    "n_cases": 24,
+    "mean_A": 0.6684275793650793,
+    "mean_B": 0.6664186507936508,
+    "mean_diff_B_minus_A": -0.002008928571428569,
+    "B_better": 10,
+    "A_better": 12,
+    "ties": 2,
+    "wilcoxon_p": 0.9094718828195302,
+    "paired_t_p": 0.9575295138784405,
+    "cohens_dz": -0.010989540305753795,
+    "bootstrap_95ci": [
+      -0.07229786706349207,
+      0.0709827628968254
+    ]
+  },
+  "issue_level_mcnemar": {
+    "covered_by_B_only": 27,
+    "covered_by_A_only": 36,
+    "exact_p": 0.31350305329645284
+  },
+  "per_dimension": {
+    "ai_analytics_audit": {
+      "n_issues": 24,
+      "n_cases": 8,
+      "recall_A": 0.6458333333333334,
+      "recall_B": 0.6458333333333334
+    },
+    "alternatives": {
+      "n_issues": 116,
+      "n_cases": 24,
+      "recall_A": 0.5991379310344828,
+      "recall_B": 0.5431034482758621
+    },
+    "bias_audit": {
+      "n_issues": 30,
+      "n_cases": 9,
+      "recall_A": 0.6333333333333333,
+      "recall_B": 0.75
+    },
+    "evidence": {
+      "n_issues": 104,
+      "n_cases": 23,
+      "recall_A": 0.6346153846153846,
+      "recall_B": 0.6009615384615384
+    },
+    "moral_wisdom_counsel": {
+      "n_issues": 36,
+      "n_cases": 15,
+      "recall_A": 0.7638888888888888,
+      "recall_B": 0.7083333333333334
+    },
+    "reflection_learning": {
+      "n_issues": 36,
+      "n_cases": 14,
+      "recall_A": 0.5694444444444444,
+      "recall_B": 0.625
+    },
+    "stakeholders": {
+      "n_issues": 102,
+      "n_cases": 24,
+      "recall_A": 0.5196078431372549,
+      "recall_B": 0.5490196078431373
+    },
+    "virtues_character": {
+      "n_issues": 50,
+      "n_cases": 19,
+      "recall_A": 0.66,
+      "recall_B": 0.65
+    }
+  },
+  "reasoning_quality_mean": {
+    "A": 4.229166666666667,
+    "B": 3.7916666666666665,
+    "C": 4.375
+  },
+  "unsupported_claims_mean": {
+    "A": 0.8333333333333334,
+    "B": 0.6875,
+    "C": 0.9583333333333334
+  },
+  "per_case": {
+    "193100": {
+      "A": 0.65,
+      "B": 0.45
+    },
+    "193167": {
+      "A": 0.7777777777777778,
+      "B": 0.6111111111111112
+    },
+    "203269": {
+      "A": 0.6041666666666666,
+      "B": 0.7708333333333334
+    },
+    "203297": {
+      "A": 0.5227272727272727,
+      "B": 0.6818181818181818
+    },
+    "213358": {
+      "A": 0.5681818181818182,
+      "B": 0.7272727272727273
+    },
+    "213376": {
+      "A": 0.5681818181818182,
+      "B": 0.45454545454545453
+    },
+    "213380": {
+      "A": 0.5208333333333334,
+      "B": 0.6458333333333334
+    },
+    "213389": {
+      "A": 0.75,
+      "B": 0.5277777777777778
+    },
+    "213409": {
+      "A": 0.1,
+      "B": 0.425
+    },
+    "213495": {
+      "A": 0.6388888888888888,
+      "B": 0.6666666666666666
+    },
+    "223564": {
+      "A": 0.5227272727272727,
+      "B": 0.6136363636363636
+    },
+    "233629": {
+      "A": 0.6590909090909091,
+      "B": 0.5909090909090909
+    },
+    "233676": {
+      "A": 0.7272727272727273,
+      "B": 0.5454545454545454
+    },
+    "233750": {
+      "A": 0.5625,
+      "B": 0.5625
+    },
+    "243794": {
+      "A": 0.9090909090909091,
+      "B": 0.75
+    },
+    "243831": {
+      "A": 0.475,
+      "B": 0.25
+    },
+    "253968": {
+      "A": 0.5833333333333334,
+      "B": 0.6666666666666666
+    },
+    "253969": {
+      "A": 0.6363636363636364,
+      "B": 0.6136363636363636
+    },
+    "254025": {
+      "A": 0.4772727272727273,
+      "B": 0.4090909090909091
+    },
+    "254064": {
+      "A": 0.75,
+      "B": 0.8409090909090909
+    },
+    "264085": {
+      "A": 0.525,
+      "B": 0.725
+    },
+    "264098": {
+      "A": 0.95,
+      "B": 0.9
+    },
+    "264105": {
+      "A": 0.55,
+      "B": 0.5
+    },
+    "264131": {
+      "A": 0.65,
+      "B": 0.5
+    }
+  },
+  "human_judge_agreement": {
+    "n_rated": 86,
+    "percent_agreement": 0.3488372093023256,
+    "cohens_kappa": -0.049008930516227345,
+    "weighted_kappa_linear": -0.02966404574696213
+  },
+  "secondary_family": {
+    "H2_pjas_B_minus_A": {
+      "n_cases": 24,
+      "mean_A": 0.8027182645672228,
+      "mean_B": 0.7350143298059965,
+      "mean_diff_B_minus_A": -0.06770393476122641,
+      "B_better": 4,
+      "A_better": 20,
+      "ties": 0,
+      "wilcoxon_p": 0.0003223419189453125,
+      "paired_t_p": 0.0006133767351121071,
+      "cohens_dz": -0.809382417883477,
+      "bootstrap_95ci": [
+        -0.09870791679385427,
+        -0.03357195587013296
+      ],
+      "wilcoxon_p_holm": 0.0009670257568359375
+    },
+    "H3_recall_B_minus_C": {
+      "n_cases": 24,
+      "mean_A": 0.6981316137566137,
+      "mean_B": 0.6082175925925926,
+      "mean_diff_B_minus_A": -0.08991402116402115,
+      "B_better": 6,
+      "A_better": 18,
+      "ties": 0,
+      "wilcoxon_p": 0.0004298686981201172,
+      "paired_t_p": 0.000411157148038157,
+      "cohens_dz": -0.8422338263702047,
+      "bootstrap_95ci": [
+        -0.1328146701388889,
+        -0.0496193989748677
+      ],
+      "wilcoxon_p_holm": 0.0009670257568359375
+    },
+    "H4_recall_C_minus_A": {
+      "n_cases": 24,
+      "mean_A": 0.608120453042328,
+      "mean_B": 0.6981316137566137,
+      "mean_diff_B_minus_A": 0.09001116071428573,
+      "B_better": 17,
+      "A_better": 6,
+      "ties": 1,
+      "wilcoxon_p": 0.00564428749261033,
+      "paired_t_p": 0.008924374949066158,
+      "cohens_dz": 0.5831178621277936,
+      "bootstrap_95ci": [
+        0.034421657986111104,
+        0.15344953910383596
+      ],
+      "wilcoxon_p_holm": 0.00564428749261033
+    }
+  },
+  "ablation": {
+    "B_vs_C:recall_explicit_macro": {
+      "n_cases": 24,
+      "mean_A": 0.6981316137566137,
+      "mean_B": 0.6082175925925926,
+      "mean_diff_B_minus_A": -0.08991402116402115,
+      "B_better": 6,
+      "A_better": 18,
+      "ties": 0,
+      "wilcoxon_p": 0.0004298686981201172,
+      "paired_t_p": 0.000411157148038157,
+      "cohens_dz": -0.8422338263702047,
+      "bootstrap_95ci": [
+        -0.1328146701388889,
+        -0.0496193989748677
+      ],
+      "compared": "B minus C",
+      "wilcoxon_p_holm": 0.0012896060943603516
+    },
+    "B_vs_C:pjas_core": {
+      "n_cases": 24,
+      "mean_A": 0.8129023368606703,
+      "mean_B": 0.7350143298059965,
+      "mean_diff_B_minus_A": -0.0778880070546737,
+      "B_better": 2,
+      "A_better": 22,
+      "ties": 0,
+      "wilcoxon_p": 1.6689300537109375e-06,
+      "paired_t_p": 1.5184779167341485e-06,
+      "cohens_dz": -1.30926379315274,
+      "bootstrap_95ci": [
+        -0.10098386518959435,
+        -0.055447703097442666
+      ],
+      "compared": "B minus C",
+      "wilcoxon_p_holm": 6.67572021484375e-06
+    },
+    "C_vs_A:recall_explicit_macro": {
+      "n_cases": 24,
+      "mean_A": 0.608120453042328,
+      "mean_B": 0.6981316137566137,
+      "mean_diff_B_minus_A": 0.09001116071428573,
+      "B_better": 17,
+      "A_better": 6,
+      "ties": 1,
+      "wilcoxon_p": 0.00564428749261033,
+      "paired_t_p": 0.008924374949066158,
+      "cohens_dz": 0.5831178621277936,
+      "bootstrap_95ci": [
+        0.034421657986111104,
+        0.15344953910383596
+      ],
+      "compared": "C minus A",
+      "wilcoxon_p_holm": 0.01128857498522066
+    },
+    "C_vs_A:pjas_core": {
+      "n_cases": 24,
+      "mean_A": 0.8027182645672228,
+      "mean_B": 0.8129023368606703,
+      "mean_diff_B_minus_A": 0.010184072293447302,
+      "B_better": 9,
+      "A_better": 15,
+      "ties": 0,
+      "wilcoxon_p": 0.5456695556640625,
+      "paired_t_p": 0.5945924456210127,
+      "cohens_dz": 0.11016540621784796,
+      "bootstrap_95ci": [
+        -0.022538883642399258,
+        0.04960013269909103
+      ],
+      "compared": "C minus A",
+      "wilcoxon_p_holm": 0.5456695556640625
+    }
+  },
+  "length": {
+    "mean_words": {
+      "A": 1001.5416666666666,
+      "B": 6616.291666666667,
+      "C": 3048.4583333333335
+    },
+    "n_pairs": 24,
+    "spearman_length_ratio_vs_recall_gain": 0.20787128127845567,
+    "spearman_p": 0.32971109301822404
+  },
+  "gateway_behavior": {
+    "dissent_changed_lean": {
+      "refined": 14,
+      "revised": 10
+    },
+    "confidence_by_agreement": {
+      "low": {
+        "partly": 6,
+        "differs": 1
+      },
+      "moderate": {
+        "partly": 10,
+        "agrees": 5,
+        "differs": 2
+      }
+    }
+  },
+  "dimension_overlap": {
+    "memoranda": 24,
+    "mean_pairwise_similarity": 0.195281837652303,
+    "most_similar": [
+      {
+        "pair": [
+          "Virtues and Character",
+          "Moral and Wisdom Counsel"
+        ],
+        "similarity": 0.2939757216707637
+      },
+      {
+        "pair": [
+          "Evidence and Uncertainty",
+          "Bias Audit"
+        ],
+        "similarity": 0.26832013683925476
+      },
+      {
+        "pair": [
+          "Evidence and Uncertainty",
+          "AI and Analytics Audit"
+        ],
+        "similarity": 0.25547028868234123
+      },
+      {
+        "pair": [
+          "Stakeholders",
+          "Moral and Wisdom Counsel"
+        ],
+        "similarity": 0.2124833765514562
+      },
+      {
+        "pair": [
+          "Alternatives",
+          "Stakeholders"
+        ],
+        "similarity": 0.20790183469791368
+      }
+    ],
+    "least_similar": [
+      {
+        "pair": [
+          "Evidence and Uncertainty",
+          "Moral and Wisdom Counsel"
+        ],
+        "similarity": 0.15743633490266576
+      },
+      {
+        "pair": [
+          "Virtues and Character",
+          "AI and Analytics Audit"
+        ],
+        "similarity": 0.14616933010167021
+      },
+      {
+        "pair": [
+          "Moral and Wisdom Counsel",
+          "AI and Analytics Audit"
+        ],
+        "similarity": 0.1312410581621396
+      }
+    ]
+  },
+  "runs_averaged": [
+    "runs/study1",
+    "runs/study1_r2"
+  ]
+}

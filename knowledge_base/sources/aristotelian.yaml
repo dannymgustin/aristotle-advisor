@@ -1,0 +1,129 @@
+# Aristotelian source pack.
+#
+# Grounds the Virtues & Character and Moral & Wisdom Counsel dimensions.
+# Text pulled live from the W. D. Ross translation of the Nicomachean
+# Ethics (MIT Classics Archive) during this build on 2026-11-06.
+
+- id: aristotle-ne-vi5-phronesis-definition
+  tradition: aristotelian
+  dimension_tags: [virtues_character, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "The remaining alternative, then, is that it is a true and reasoned state
+    of capacity to act with regard to the things that are good or bad for
+    man." Restated shortly after: "Practical wisdom, then, must be a reasoned
+    and true state of capacity to act with regard to human goods."
+  locator: "Nicomachean Ethics, Book VI, Chapter 5"
+  source_title: "Nicomachean Ethics"
+  translator_or_edition: "W. D. Ross translation, MIT Classics Archive"
+  source_url: "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
+  notes: >
+    This is the project's central working definition of phronesis (practical
+    wisdom): not mere cleverness, and not knowledge of universals alone, but
+    a reasoned capacity to act correctly about particular, concrete human
+    goods. Per the Literature Survey (Section 7), recent business-ethics
+    scholarship (Steyl, 2020) argues this Book VI chapter is usually read too
+    narrowly and neglects two related components, sunesis (perceptive
+    judgment of others' testimony) and gnome (knowing when a general rule
+    should admit an exception) -- both of which bear directly on how the
+    Virtues & Character dimension should be scoped, not just this one
+    definition.
+
+- id: aristotle-advising-alexander-governing-metaphor
+  tradition: aristotelian
+  dimension_tags: [moral_wisdom_counsel]
+  content_type: interpretation
+  verification_status: unverified_placeholder
+  text: >
+    The project's governing metaphor, "Aristotle advising Alexander," is used
+    throughout the Aristotle Project's own specification and brief documents
+    to frame the Advisor's relationship to its human user: the advisor
+    illuminates considerations the decision-maker might not have weighed, but
+    the decision-maker remains the one who acts and is accountable. This is a
+    framing device drawn from the historical relationship between Aristotle
+    and Alexander the Great, not a quotation from a specific primary text.
+  locator: null
+  source_title: "The Aristotle Project (sponsor framing, not a primary source)"
+  translator_or_edition: null
+  source_url: null
+  notes: >
+    Flagged UNVERIFIED_PLACEHOLDER deliberately: this entry documents an
+    in-project framing convention, not a claim about a primary text, so no
+    further "verification against a source" is applicable to it. It is kept
+    in the knowledge base (rather than only in code comments) so the
+    retriever can surface it when a dimension needs to explain the project's
+    own advisor/decision-maker relationship.
+
+- id: steyl-2020-sunesis-and-gnome
+  tradition: aristotelian
+  dimension_tags: [virtues_character, moral_wisdom_counsel]
+  content_type: paraphrase
+  verification_status: paraphrase_checked_against_source
+  text: >
+    Steven Steyl argues that business-ethics writing on Aristotelian
+    practical wisdom has neglected two capacities Aristotle sets out in
+    Nicomachean Ethics Book VI. The first, sunesis (judgement or
+    comprehension), is the capacity to evaluate perceptively what other
+    people tell you: advice, reports, and other testimony. It only judges;
+    it does not itself say what to do. The second, gnome (discernment), is
+    the capacity to discern rightly when a general moral rule should admit
+    an exception, which Steyl connects to Aristotle's idea of the
+    equitable. He argues that businesspeople who want to act rightly need
+    both, and that both grow out of everyday experience.
+  locator: "pp. 417, 420, 423"
+  source_title: "Aristotelian Practical Wisdom in Business Ethics: Two Neglected Components"
+  translator_or_edition: "Steyl, S. (2020). Journal of Business Ethics, 163(3), 417-428."
+  source_url: "https://doi.org/10.1007/s10551-018-4040-x"
+  notes: >
+    Secondary scholarship, filed under the Aristotelian tradition because it
+    interprets Aristotle. Checked against the full article on 2026-11-16;
+    wording tightened to Steyl's own glosses, no substantive error found.
+    Gives the Virtues & Character dimension two concrete questions beyond
+    the Book VI definition: how well is the decision-maker weighing what
+    others are telling them, and is a rule being applied where the
+    particular case calls for an exception.
+
+- id: aristotle-ne-iii3-deliberation-about-means
+  tradition: aristotelian
+  dimension_tags: [alternatives]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "We deliberate not about ends but about means." And, of those who
+    deliberate: "if it seems to be produced by several means they consider by
+    which it is most easily and best produced"
+  locator: "Nicomachean Ethics, Book III, Chapter 3"
+  source_title: "Nicomachean Ethics"
+  translator_or_edition: "W. D. Ross translation, MIT Classics Archive"
+  source_url: "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html"
+  notes: >
+    Aristotle's account of deliberation: once the end is set, the work is to
+    survey the several means and choose the best. Grounds the Alternatives
+    dimension classically, alongside Simon (1955) and the Heaths. The second
+    quotation is a clause; the sentence continues with the case where only
+    one means is available. Fetched 2026-11-25 by an automated reader
+    instructed to copy exactly.
+
+- id: aristotle-ne-v10-equity
+  tradition: aristotelian
+  dimension_tags: [virtues_character, moral_wisdom_counsel]
+  content_type: quotation
+  verification_status: fetched_from_primary_source
+  text: >
+    "the equitable is just, but not the legally just but a correction of
+    legal justice" ... "all law is universal but about some things it is not
+    possible to make a universal statement which shall be correct"
+  locator: "Nicomachean Ethics, Book V, Chapter 10"
+  source_title: "Nicomachean Ethics"
+  translator_or_edition: "W. D. Ross translation, MIT Classics Archive"
+  source_url: "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html"
+  notes: >
+    Aristotle's account of equity: a general rule cannot fit every case, and
+    the equitable person corrects the rule where it would be unjust in the
+    particular case. This is the primary text behind Steyl's (2020) "gnome"
+    and gives the Virtues and Character dimension its question about whether
+    a policy or stated commitment is being applied where the case calls for
+    an exception. Two clauses from adjacent sentences; fetched 2026-11-25 by
+    an automated reader instructed to copy exactly.
+
