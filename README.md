@@ -26,7 +26,7 @@ Full results are in [`results/`](results/); the study's plan and prompts are in 
 Requires Python 3.11 or later.
 
 ```bash
-git clone https://github.com/<your-username>/aristotle-advisor.git
+git clone https://github.com/dannymgustin/aristotle-advisor.git
 cd aristotle-advisor
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
